@@ -1,0 +1,1933 @@
+1
+00:00:00,000 --> 00:00:03,640
+You know, when Brent originally invited me here,
+
+2
+00:00:03,640 --> 00:00:05,400
+I was thinking about this.
+
+3
+00:00:05,400 --> 00:00:10,240
+You know, what do I know now that I wish I knew then?
+
+4
+00:00:10,240 --> 00:00:11,440
+And you know, it wasn't that long ago.
+
+5
+00:00:11,440 --> 00:00:13,400
+Actually, it was that long ago
+
+6
+00:00:13,400 --> 00:00:15,000
+when I was a graduate student here
+
+7
+00:00:15,000 --> 00:00:17,200
+and I had an office right across the way here
+
+8
+00:00:18,240 --> 00:00:20,340
+and I was studying industrial engineering
+
+9
+00:00:22,200 --> 00:00:24,000
+and I had a vision for the future.
+
+10
+00:00:25,400 --> 00:00:26,799
+And when I left the university,
+
+11
+00:00:26,799 --> 00:00:30,320
+I found out that life works differently in the real world
+
+12
+00:00:30,320 --> 00:00:31,440
+than in the academic world.
+
+13
+00:00:31,440 --> 00:00:33,599
+So I wanna share some of that experience
+
+14
+00:00:33,599 --> 00:00:35,720
+and Brent told me not to use the E word here,
+
+15
+00:00:35,720 --> 00:00:37,020
+so I'm not gonna use that.
+
+16
+00:00:38,880 --> 00:00:40,160
+Entrepreneurship.
+
+17
+00:00:41,520 --> 00:00:44,040
+So instead, I'm gonna use the V word.
+
+18
+00:00:44,919 --> 00:00:47,360
+Anybody know what the V word might be?
+
+19
+00:00:47,360 --> 00:00:48,200
+Venture.
+
+20
+00:00:49,080 --> 00:00:50,619
+Not bad, not bad.
+
+21
+00:00:54,240 --> 00:00:55,400
+Value.
+
+22
+00:00:55,400 --> 00:00:56,720
+Value, yeah.
+
+23
+00:00:57,599 --> 00:00:58,939
+Ultimately, everything in life
+
+24
+00:00:58,939 --> 00:01:00,680
+is about how you create value
+
+25
+00:01:00,680 --> 00:01:02,439
+and entrepreneurship is the means
+
+26
+00:01:02,439 --> 00:01:06,059
+by which that value shows up into the hands of who?
+
+27
+00:01:07,279 --> 00:01:08,120
+The consumer.
+
+28
+00:01:09,160 --> 00:01:10,800
+Are we consumers?
+
+29
+00:01:10,800 --> 00:01:12,519
+Anybody in here not a consumer?
+
+30
+00:01:14,300 --> 00:01:15,680
+Yeah, see?
+
+31
+00:01:15,680 --> 00:01:16,959
+We like entrepreneurs.
+
+32
+00:01:16,959 --> 00:01:18,459
+We just don't like talking about them here
+
+33
+00:01:18,459 --> 00:01:22,040
+for reasons that only Brent knows.
+
+34
+00:01:22,040 --> 00:01:24,599
+But in any event, at the core is,
+
+35
+00:01:24,599 --> 00:01:26,419
+I'm actually a philosopher
+
+36
+00:01:26,419 --> 00:01:30,199
+disguised as a professor who teaches entrepreneurship.
+
+37
+00:01:30,199 --> 00:01:31,339
+So here's the deal.
+
+38
+00:01:32,839 --> 00:01:34,720
+You can only live life going forward
+
+39
+00:01:36,040 --> 00:01:39,699
+and you can only understand life looking backward.
+
+40
+00:01:40,820 --> 00:01:43,180
+There's a lot of stuff as you go through life
+
+41
+00:01:43,180 --> 00:01:46,800
+that you will not know the true meaning of
+
+42
+00:01:46,800 --> 00:01:48,519
+until you have 10 years under your belt
+
+43
+00:01:48,519 --> 00:01:50,879
+and you go, okay, now I know why all these pieces
+
+44
+00:01:50,879 --> 00:01:52,180
+are the way that they are.
+
+45
+00:01:53,019 --> 00:01:53,860
+Right?
+
+46
+00:01:53,860 --> 00:01:55,660
+Does that make any sense?
+
+47
+00:01:55,660 --> 00:01:57,739
+It might to some of you, maybe not to any of you.
+
+48
+00:01:57,739 --> 00:01:58,900
+I don't know.
+
+49
+00:01:58,900 --> 00:02:03,379
+All I know is this is an important component of my talk.
+
+50
+00:02:03,379 --> 00:02:08,380
+So, you're born, you go through a cycle in life,
+
+51
+00:02:10,759 --> 00:02:15,300
+and then somewhere along the way, something happens.
+
+52
+00:02:15,300 --> 00:02:16,479
+Right, the journey ends.
+
+53
+00:02:16,479 --> 00:02:19,139
+But in between is everything
+
+54
+00:02:19,139 --> 00:02:21,119
+that's possible for you in life.
+
+55
+00:02:22,179 --> 00:02:25,220
+So, back in the day when I was in high school,
+
+56
+00:02:25,220 --> 00:02:27,820
+I was told that computers are the future.
+
+57
+00:02:27,820 --> 00:02:29,259
+So I got real excited about that.
+
+58
+00:02:29,259 --> 00:02:31,059
+Of course, you know, back then,
+
+59
+00:02:31,059 --> 00:02:32,899
+what do you think computers use
+
+60
+00:02:32,899 --> 00:02:35,779
+as input into the computer system?
+
+61
+00:02:36,940 --> 00:02:38,360
+Anybody have any ideas?
+
+62
+00:02:41,619 --> 00:02:43,419
+Index cards, yeah, kinda.
+
+63
+00:02:43,419 --> 00:02:45,259
+They're called punch cards.
+
+64
+00:02:45,259 --> 00:02:47,460
+We sat down at the machine and we made a lot of noise.
+
+65
+00:02:47,460 --> 00:02:49,699
+It actually sounded like a machine gun.
+
+66
+00:02:49,699 --> 00:02:51,399
+As you typed, it was a lot of fun.
+
+67
+00:02:52,419 --> 00:02:53,740
+But I got excited about it,
+
+68
+00:02:53,740 --> 00:02:55,100
+because I said, hey, that's the future.
+
+69
+00:02:55,100 --> 00:02:57,419
+So I'm looking for a way, how do I learn
+
+70
+00:02:57,419 --> 00:02:59,100
+to become one of these people
+
+71
+00:02:59,100 --> 00:03:02,020
+that's capable of programming these computers?
+
+72
+00:03:03,020 --> 00:03:04,779
+So, I grew up in New York City.
+
+73
+00:03:04,779 --> 00:03:07,419
+I attended Brooklyn Technical High School.
+
+74
+00:03:07,419 --> 00:03:10,220
+It was an engineering prep school, so I had a good start,
+
+75
+00:03:10,220 --> 00:03:12,100
+but there were no computers there.
+
+76
+00:03:12,100 --> 00:03:15,559
+So I had to begin doing my own research.
+
+77
+00:03:16,699 --> 00:03:18,600
+So, I started looking around,
+
+78
+00:03:19,600 --> 00:03:22,919
+and I saw these funny devices.
+
+79
+00:03:22,919 --> 00:03:24,320
+Anybody know what this is?
+
+80
+00:03:28,000 --> 00:03:28,839
+No.
+
+81
+00:03:30,199 --> 00:03:31,880
+This is a transistor radio.
+
+82
+00:03:32,839 --> 00:03:34,960
+Everybody knows what a radio is, yes?
+
+83
+00:03:34,960 --> 00:03:35,800
+Radio?
+
+84
+00:03:36,639 --> 00:03:37,600
+No, yes?
+
+85
+00:03:39,039 --> 00:03:39,880
+Okay, good.
+
+86
+00:03:42,119 --> 00:03:44,059
+And I started seeing these signs in the window.
+
+87
+00:03:44,059 --> 00:03:46,080
+This was in New York City on 34th Street,
+
+88
+00:03:46,080 --> 00:03:47,839
+right across from Macy's.
+
+89
+00:03:47,839 --> 00:03:49,639
+And they started advertising these radios,
+
+90
+00:03:49,639 --> 00:03:53,679
+and they were saying, 10 transistors.
+
+91
+00:03:53,679 --> 00:03:57,020
+And then I'd see a radio with 20, and then 30 transistors.
+
+92
+00:03:57,020 --> 00:03:57,960
+I didn't know what it meant,
+
+93
+00:03:57,960 --> 00:04:00,600
+but I knew I had to have the one with the 30.
+
+94
+00:04:00,600 --> 00:04:02,940
+Now, how many transistors are in a computer?
+
+95
+00:04:02,940 --> 00:04:03,860
+Anybody know?
+
+96
+00:04:06,240 --> 00:04:07,080
+How many?
+
+97
+00:04:08,520 --> 00:04:09,679
+A lot, right?
+
+98
+00:04:09,679 --> 00:04:10,699
+How many?
+
+99
+00:04:10,699 --> 00:04:13,440
+These integrated circuits that are the basis
+
+100
+00:04:13,440 --> 00:04:15,559
+for modern computing, right,
+
+101
+00:04:15,559 --> 00:04:18,760
+consist of hundreds of millions of transistors.
+
+102
+00:04:18,760 --> 00:04:21,119
+So, they must do something really important, right?
+
+103
+00:04:21,119 --> 00:04:23,799
+Anybody know what a transistor does?
+
+104
+00:04:23,799 --> 00:04:25,279
+I'm not pointing at you, I'm just,
+
+105
+00:04:25,279 --> 00:04:27,640
+you're a double E guy, right?
+
+106
+00:04:27,640 --> 00:04:28,480
+What do they do?
+
+107
+00:04:30,640 --> 00:04:32,440
+Transmit current?
+
+108
+00:04:32,440 --> 00:04:35,040
+And in computers, they act as a switch, right?
+
+109
+00:04:35,040 --> 00:04:38,519
+That's all they're doing, on, off, on, off, that's it.
+
+110
+00:04:38,519 --> 00:04:39,579
+All right?
+
+111
+00:04:39,579 --> 00:04:43,320
+The transistor changed everything.
+
+112
+00:04:43,320 --> 00:04:45,359
+Every device you have today
+
+113
+00:04:46,119 --> 00:04:48,600
+that's electronic depended on this device
+
+114
+00:04:48,600 --> 00:04:49,880
+coming into reality.
+
+115
+00:04:50,959 --> 00:04:55,959
+Now, what precipitated the development of the transistor?
+
+116
+00:05:03,079 --> 00:05:05,399
+I'm sorry, I had to look at you, but I did,
+
+117
+00:05:05,399 --> 00:05:06,839
+and now we're stuck.
+
+118
+00:05:06,839 --> 00:05:07,679
+What's that?
+
+119
+00:05:07,679 --> 00:05:08,519
+A resistor.
+
+120
+00:05:08,519 --> 00:05:09,500
+A resistor?
+
+121
+00:05:11,279 --> 00:05:12,600
+Well, there is some relationship
+
+122
+00:05:12,600 --> 00:05:14,399
+to resistors and transistors.
+
+123
+00:05:16,359 --> 00:05:18,519
+What came before the transistor?
+
+124
+00:05:18,519 --> 00:05:19,359
+Anybody know?
+
+125
+00:05:20,559 --> 00:05:22,279
+Vacuum tubes.
+
+126
+00:05:22,279 --> 00:05:24,239
+What was the problem with vacuum tubes?
+
+127
+00:05:26,160 --> 00:05:28,320
+They, what?
+
+128
+00:05:28,320 --> 00:05:29,559
+They break.
+
+129
+00:05:29,559 --> 00:05:30,720
+They're like light bulbs, right?
+
+130
+00:05:30,720 --> 00:05:33,820
+They heat, the elements burn out,
+
+131
+00:05:33,820 --> 00:05:37,040
+and they tend to become unreliable over long term.
+
+132
+00:05:37,040 --> 00:05:40,059
+And you can't pack a lot of them in a small space.
+
+133
+00:05:40,059 --> 00:05:41,760
+So, somebody said, well, let's develop
+
+134
+00:05:41,760 --> 00:05:42,920
+a different kind of device.
+
+135
+00:05:42,920 --> 00:05:45,220
+So, the transistor, so that got me interested.
+
+136
+00:05:46,119 --> 00:05:47,279
+Right, and so one of my friends,
+
+137
+00:05:47,279 --> 00:05:48,119
+when I was in high school,
+
+138
+00:05:48,119 --> 00:05:52,000
+he gave me this catalog, Lafayette Radio Electronics.
+
+139
+00:05:54,760 --> 00:05:58,119
+I studied that catalog day and night.
+
+140
+00:05:58,119 --> 00:05:59,799
+And literally, all it was was pictures
+
+141
+00:05:59,799 --> 00:06:02,940
+of transistors and resistors and capacitors
+
+142
+00:06:02,940 --> 00:06:04,779
+with their specifications.
+
+143
+00:06:05,839 --> 00:06:07,040
+Now, why did I do that?
+
+144
+00:06:10,359 --> 00:06:14,059
+Because I knew there was power in these devices.
+
+145
+00:06:14,059 --> 00:06:15,040
+I just didn't know what they were.
+
+146
+00:06:15,720 --> 00:06:17,519
+So, I needed to find out.
+
+147
+00:06:17,519 --> 00:06:20,119
+So, when I went to high school and I studied electronics,
+
+148
+00:06:20,119 --> 00:06:23,399
+they gave me this manual, the RCA tube manual.
+
+149
+00:06:24,399 --> 00:06:25,920
+Right, because we're right in that transition.
+
+150
+00:06:25,920 --> 00:06:29,000
+I studied that, too, because I got excited about it.
+
+151
+00:06:29,000 --> 00:06:31,679
+And that led to this, HeathKit.
+
+152
+00:06:31,679 --> 00:06:33,040
+Anybody here have HeathKit?
+
+153
+00:06:35,000 --> 00:06:37,600
+Well, back when, this was before the dinosaurs,
+
+154
+00:06:37,600 --> 00:06:39,040
+no, after the dinosaurs.
+
+155
+00:06:40,040 --> 00:06:45,040
+People like me, nerds, used to build electronic kits.
+
+156
+00:06:46,359 --> 00:06:50,079
+Voltmeters, ohmmeters, oscilloscopes, power supplies,
+
+157
+00:06:50,079 --> 00:06:51,380
+you name it, I built it.
+
+158
+00:06:52,679 --> 00:06:53,760
+Right, why?
+
+159
+00:06:53,760 --> 00:06:55,640
+Because I was curious.
+
+160
+00:06:55,640 --> 00:06:57,760
+Right, I wanted that hands-on experience.
+
+161
+00:06:58,679 --> 00:07:00,679
+So, I'm fast-forwarding.
+
+162
+00:07:00,679 --> 00:07:03,000
+I'm graduate school here at ASU,
+
+163
+00:07:03,000 --> 00:07:04,279
+studying systems engineering.
+
+164
+00:07:04,279 --> 00:07:06,279
+I have an undergrad degree in electronics
+
+165
+00:07:06,279 --> 00:07:07,600
+and computer science.
+
+166
+00:07:09,160 --> 00:07:12,160
+And I'm thinking, I've learned everything I need to know
+
+167
+00:07:12,160 --> 00:07:14,079
+now to have a successful career.
+
+168
+00:07:15,160 --> 00:07:17,399
+I was a graduate teaching assistant.
+
+169
+00:07:17,399 --> 00:07:19,239
+I knew a lot of people.
+
+170
+00:07:19,239 --> 00:07:21,000
+And I was ready for the work world.
+
+171
+00:07:21,839 --> 00:07:26,839
+So, this chart here represents the stages of your life,
+
+172
+00:07:27,600 --> 00:07:28,559
+my life, too.
+
+173
+00:07:29,640 --> 00:07:31,700
+All right, so, I started looking for a job
+
+174
+00:07:31,700 --> 00:07:33,260
+and the future looked bright.
+
+175
+00:07:34,500 --> 00:07:36,559
+I got my first real job in Houston, Texas,
+
+176
+00:07:36,559 --> 00:07:39,399
+working for a company that did geophysical mapping
+
+177
+00:07:40,760 --> 00:07:42,559
+as a programmer analyst.
+
+178
+00:07:43,440 --> 00:07:45,880
+And I thought, now I get to use
+
+179
+00:07:45,880 --> 00:07:48,260
+everything I learned in graduate school.
+
+180
+00:07:49,559 --> 00:07:53,399
+Now, what do you think happened when I got to that job?
+
+181
+00:07:53,399 --> 00:07:54,440
+Any ideas?
+
+182
+00:07:57,720 --> 00:08:01,279
+I didn't use one single thing I learned in graduate school.
+
+183
+00:08:02,279 --> 00:08:04,200
+In fact, the only skill that I used
+
+184
+00:08:04,200 --> 00:08:06,760
+was when I learned to program in Fortran.
+
+185
+00:08:06,760 --> 00:08:08,359
+Anybody ever hear of Fortran?
+
+186
+00:08:09,440 --> 00:08:12,359
+All right, that's it, that's all I used.
+
+187
+00:08:12,359 --> 00:08:13,720
+Of course, I asked my boss about it.
+
+188
+00:08:13,720 --> 00:08:15,119
+You know what he said to me?
+
+189
+00:08:17,000 --> 00:08:18,399
+Got you the job, didn't it?
+
+190
+00:08:19,239 --> 00:08:20,859
+I said, yeah.
+
+191
+00:08:20,859 --> 00:08:23,000
+I said, but I'm not gonna be sticking around here
+
+192
+00:08:23,000 --> 00:08:26,200
+because I wanna use what I learned.
+
+193
+00:08:26,200 --> 00:08:27,040
+All right?
+
+194
+00:08:28,220 --> 00:08:31,700
+So, I learned a harsh lesson.
+
+195
+00:08:32,539 --> 00:08:36,940
+The business has its own plan, it doesn't have your plan,
+
+196
+00:08:36,940 --> 00:08:39,700
+unless you're a value creator.
+
+197
+00:08:39,700 --> 00:08:41,840
+And I didn't understand that at the time,
+
+198
+00:08:41,840 --> 00:08:43,299
+but I sure understand it now.
+
+199
+00:08:45,059 --> 00:08:49,260
+So, moving on up, I started making some money
+
+200
+00:08:49,260 --> 00:08:52,539
+as I started to understand what was really going on.
+
+201
+00:08:53,659 --> 00:08:57,059
+And I literally tripled my salary in two years.
+
+202
+00:08:58,299 --> 00:08:59,539
+That's really hard to do.
+
+203
+00:09:00,380 --> 00:09:03,580
+But, I understood how to create value
+
+204
+00:09:03,580 --> 00:09:05,719
+and I understood how to communicate it.
+
+205
+00:09:05,719 --> 00:09:08,239
+And that gave me new opportunity.
+
+206
+00:09:08,239 --> 00:09:11,659
+And that's hopefully something you'll take away from this.
+
+207
+00:09:12,539 --> 00:09:15,539
+All right, so time to share what I knew,
+
+208
+00:09:15,539 --> 00:09:18,599
+what I know now, what I wish I knew then.
+
+209
+00:09:19,460 --> 00:09:22,340
+All right, so you can see as I progress
+
+210
+00:09:22,340 --> 00:09:24,419
+and as I've gotten older,
+
+211
+00:09:25,700 --> 00:09:27,400
+hey, it's not easy getting old.
+
+212
+00:09:27,400 --> 00:09:30,640
+But, nonetheless, I'm somewhere between
+
+213
+00:09:30,640 --> 00:09:32,159
+this stage and this stage.
+
+214
+00:09:36,599 --> 00:09:39,799
+All right, so looking backward, here's what I learned.
+
+215
+00:09:40,919 --> 00:09:42,799
+Now, you don't have to spend the next 40 years
+
+216
+00:09:42,799 --> 00:09:45,179
+figuring this out, okay?
+
+217
+00:09:45,179 --> 00:09:48,380
+You can get it tonight and make a million dollars next year.
+
+218
+00:09:49,760 --> 00:09:50,760
+Okay?
+
+219
+00:09:50,760 --> 00:09:51,599
+Good.
+
+220
+00:09:53,280 --> 00:09:55,679
+First and foremost, you were born for a purpose.
+
+221
+00:09:56,599 --> 00:09:59,039
+Anybody in here, and this is a real question,
+
+222
+00:09:59,039 --> 00:10:01,559
+anybody in here know what that purpose is?
+
+223
+00:10:10,140 --> 00:10:11,840
+Not you either, huh?
+
+224
+00:10:11,840 --> 00:10:13,000
+To educate.
+
+225
+00:10:13,000 --> 00:10:15,520
+Well, I'm not gonna tell you what your purpose is.
+
+226
+00:10:15,520 --> 00:10:17,280
+But I will say this.
+
+227
+00:10:17,280 --> 00:10:20,960
+When you discover what your purpose is, everything changes.
+
+228
+00:10:20,960 --> 00:10:23,919
+And it will reorganize your life in a beautiful way.
+
+229
+00:10:23,919 --> 00:10:25,880
+You won't avoid the slings and arrows
+
+230
+00:10:25,880 --> 00:10:27,539
+of outrageous fortune.
+
+231
+00:10:27,539 --> 00:10:29,400
+You'll face all kinds of challenges,
+
+232
+00:10:29,400 --> 00:10:33,479
+but you'll do it with meaning and purpose.
+
+233
+00:10:34,659 --> 00:10:36,200
+All right.
+
+234
+00:10:36,200 --> 00:10:38,559
+Quoting my favorite boxer, Mike Tyson,
+
+235
+00:10:38,559 --> 00:10:41,119
+everybody has a plan to win.
+
+236
+00:10:41,119 --> 00:10:43,919
+So all of you have dreams and aspirations and plans,
+
+237
+00:10:43,919 --> 00:10:46,559
+how your life's gonna work out.
+
+238
+00:10:46,559 --> 00:10:49,479
+But life has a way of doing what?
+
+239
+00:10:52,119 --> 00:10:53,159
+Punching you in the face.
+
+240
+00:10:53,440 --> 00:10:55,119
+Upsetting your plans, changing things
+
+241
+00:10:55,119 --> 00:10:56,760
+in ways that you don't like.
+
+242
+00:10:58,580 --> 00:11:01,320
+So there will be setbacks and there will be obstacles.
+
+243
+00:11:02,719 --> 00:11:05,219
+Anybody in here ever face an obstacle?
+
+244
+00:11:07,000 --> 00:11:09,559
+You, you, that's it, just two people?
+
+245
+00:11:09,559 --> 00:11:12,039
+Everybody else has had an obstacle-free life?
+
+246
+00:11:13,440 --> 00:11:15,280
+Well, guess what?
+
+247
+00:11:15,280 --> 00:11:17,719
+I don't wanna smash your bubbles,
+
+248
+00:11:17,719 --> 00:11:21,640
+but it's gonna be a lot different than you think it is.
+
+249
+00:11:21,640 --> 00:11:22,559
+All right?
+
+250
+00:11:22,880 --> 00:11:24,679
+These are teaching opportunities,
+
+251
+00:11:24,679 --> 00:11:27,239
+opportunities for you to learn things
+
+252
+00:11:27,239 --> 00:11:28,599
+about yourself you never knew
+
+253
+00:11:28,599 --> 00:11:32,719
+and to dig deeper into the core of your being,
+
+254
+00:11:32,719 --> 00:11:35,080
+to bring new strength and new opportunity
+
+255
+00:11:35,080 --> 00:11:38,520
+out of what you're able to learn from this.
+
+256
+00:11:39,719 --> 00:11:41,080
+All right.
+
+257
+00:11:41,080 --> 00:11:42,780
+So one of the hard things for most people
+
+258
+00:11:42,780 --> 00:11:44,440
+is to accept responsibility.
+
+259
+00:11:48,679 --> 00:11:51,080
+Everybody know what it means to be responsible?
+
+260
+00:11:52,719 --> 00:11:53,919
+Do you like it or not?
+
+261
+00:11:56,320 --> 00:11:58,200
+See, because part of the problem is people think,
+
+262
+00:11:58,200 --> 00:12:01,900
+hey, I'm not responsible, right?
+
+263
+00:12:01,900 --> 00:12:03,359
+We call it passing the buck.
+
+264
+00:12:05,020 --> 00:12:07,919
+But until you learn to accept responsibility,
+
+265
+00:12:07,919 --> 00:12:11,919
+your life's gonna have a whole lot of problems, all right?
+
+266
+00:12:11,919 --> 00:12:15,039
+Then you wanna be accountable for your results, right?
+
+267
+00:12:15,039 --> 00:12:19,400
+You made it, you own it, and you own the results, all right?
+
+268
+00:12:19,400 --> 00:12:22,479
+And you have to take ownership of your mistakes.
+
+269
+00:12:23,320 --> 00:12:24,479
+And most people, you know what they do
+
+270
+00:12:24,479 --> 00:12:25,719
+when they made a mistake?
+
+271
+00:12:26,760 --> 00:12:30,440
+I saw this video on America's Funniest Home Videos.
+
+272
+00:12:30,440 --> 00:12:32,679
+This little kid about two years old,
+
+273
+00:12:32,679 --> 00:12:34,320
+his mother left the cookie jar out
+
+274
+00:12:34,320 --> 00:12:36,479
+with chocolate chip cookies,
+
+275
+00:12:36,479 --> 00:12:39,159
+and then she secretly filmed him.
+
+276
+00:12:39,159 --> 00:12:41,719
+As soon as mom left, what do you think the kid did?
+
+277
+00:12:43,679 --> 00:12:46,559
+He went into the cookie jar,
+
+278
+00:12:46,559 --> 00:12:49,359
+and his mother told him, don't eat those cookies.
+
+279
+00:12:50,280 --> 00:12:51,119
+And what did he do?
+
+280
+00:12:51,119 --> 00:12:52,880
+That's what he did, and he had chocolate
+
+281
+00:12:52,880 --> 00:12:55,400
+smeared all over his lips.
+
+282
+00:12:55,400 --> 00:12:57,479
+And his mother came in and said,
+
+283
+00:12:57,479 --> 00:13:00,320
+who ate the chocolate chip cookies?
+
+284
+00:13:00,320 --> 00:13:01,440
+You know what he said?
+
+285
+00:13:02,640 --> 00:13:04,640
+Anybody in here ever been two years old?
+
+286
+00:13:05,719 --> 00:13:09,080
+He said, it wasn't me, mommy.
+
+287
+00:13:10,880 --> 00:13:14,880
+All right, so we learn early to go, it wasn't me.
+
+288
+00:13:14,880 --> 00:13:17,239
+It was those guys, it was accounting, it was budgeting,
+
+289
+00:13:17,239 --> 00:13:22,039
+it was the CEO, the CFO, my teammates, whoever.
+
+290
+00:13:22,039 --> 00:13:24,000
+Stop blaming other people.
+
+291
+00:13:24,000 --> 00:13:27,919
+I'm not saying they don't have any skin in this game either,
+
+292
+00:13:27,919 --> 00:13:28,760
+but they do.
+
+293
+00:13:31,960 --> 00:13:33,679
+Okay, so keep things simple.
+
+294
+00:13:33,679 --> 00:13:35,799
+Life is complicated enough as it is.
+
+295
+00:13:38,599 --> 00:13:43,200
+And last but not least, keep calm and create value.
+
+296
+00:13:44,200 --> 00:13:48,400
+From a calm, centered mind, you can see opportunity,
+
+297
+00:13:50,119 --> 00:13:53,119
+recognize opportunity, and act on opportunity.
+
+298
+00:13:54,840 --> 00:13:57,960
+Anybody here have any ideas about how to create value?
+
+299
+00:14:02,599 --> 00:14:03,440
+No.
+
+300
+00:14:04,880 --> 00:14:06,039
+Nobody?
+
+301
+00:14:06,039 --> 00:14:08,239
+It's funny, you know?
+
+302
+00:14:08,239 --> 00:14:10,799
+Because you should know, right?
+
+303
+00:14:10,799 --> 00:14:12,760
+I guarantee you, in your private conversations,
+
+304
+00:14:13,280 --> 00:14:15,359
+you're saying to each other, hey, I have a great idea.
+
+305
+00:14:16,320 --> 00:14:17,880
+And what happens after that?
+
+306
+00:14:19,760 --> 00:14:21,280
+What happens?
+
+307
+00:14:21,280 --> 00:14:22,119
+Nothing.
+
+308
+00:14:23,559 --> 00:14:26,520
+N-O-T-H-I-N-G, nothing.
+
+309
+00:14:27,559 --> 00:14:28,400
+Why?
+
+310
+00:14:31,760 --> 00:14:32,679
+Are you afraid?
+
+311
+00:14:35,280 --> 00:14:36,119
+Yes.
+
+312
+00:14:37,039 --> 00:14:40,640
+People fear failure, eh, with good reason.
+
+313
+00:14:40,679 --> 00:14:44,599
+But that's the obstacle, and that obstacle is within you.
+
+314
+00:14:44,599 --> 00:14:48,359
+So, create value.
+
+315
+00:14:48,359 --> 00:14:50,400
+Don't just go out there and get a job.
+
+316
+00:14:50,400 --> 00:14:52,960
+How do you become a value creator?
+
+317
+00:14:52,960 --> 00:14:56,159
+All right, so we'll just, this will be the end here.
+
+318
+00:14:56,159 --> 00:14:57,440
+Who's an engineer in here?
+
+319
+00:14:58,479 --> 00:15:01,280
+All right, as an engineer, how do you create value
+
+320
+00:15:01,280 --> 00:15:02,200
+with what you know?
+
+321
+00:15:05,919 --> 00:15:07,679
+Innovate, okay.
+
+322
+00:15:08,599 --> 00:15:09,919
+Any other thoughts?
+
+323
+00:15:11,479 --> 00:15:12,320
+Part design.
+
+324
+00:15:13,400 --> 00:15:14,320
+Part design?
+
+325
+00:15:15,880 --> 00:15:18,719
+Improvements in parts?
+
+326
+00:15:18,719 --> 00:15:19,919
+Yeah, anything else?
+
+327
+00:15:19,919 --> 00:15:21,880
+All right, let's go on the management side.
+
+328
+00:15:21,880 --> 00:15:23,719
+How do you create value through management?
+
+329
+00:15:23,719 --> 00:15:26,320
+Because I heard a lot of management people in here.
+
+330
+00:15:27,280 --> 00:15:29,000
+How do you create value?
+
+331
+00:15:29,000 --> 00:15:30,840
+Is it just telling people what to do?
+
+332
+00:15:31,840 --> 00:15:33,080
+Or is it something else?
+
+333
+00:15:33,080 --> 00:15:33,919
+Okay.
+
+334
+00:15:38,919 --> 00:15:40,799
+Like signaling?
+
+335
+00:15:40,799 --> 00:15:42,200
+Speak, eh?
+
+336
+00:15:42,200 --> 00:15:44,479
+Like thinking, you know, like to think,
+
+337
+00:15:44,479 --> 00:15:47,960
+like how to do and how to manage your people
+
+338
+00:15:47,960 --> 00:15:51,880
+and how to, like, compare them to other companies
+
+339
+00:15:51,880 --> 00:15:52,719
+or something like this.
+
+340
+00:15:52,719 --> 00:15:53,559
+All right, last question.
+
+341
+00:15:53,559 --> 00:15:55,359
+What's the purpose of management?
+
+342
+00:16:01,520 --> 00:16:02,840
+To motivate.
+
+343
+00:16:03,400 --> 00:16:04,239
+To motivate?
+
+344
+00:16:04,239 --> 00:16:05,559
+Who said that?
+
+345
+00:16:05,559 --> 00:16:06,400
+Motivate people.
+
+346
+00:16:06,400 --> 00:16:08,719
+Any other command and control functions
+
+347
+00:16:08,719 --> 00:16:09,599
+management might have?
+
+348
+00:16:09,599 --> 00:16:11,200
+I don't know.
+
+349
+00:16:11,200 --> 00:16:13,400
+Like organizing resources and getting people
+
+350
+00:16:13,400 --> 00:16:16,280
+to do stuff in a way that produces value?
+
+351
+00:16:16,280 --> 00:16:17,320
+Possibly.
+
+352
+00:16:17,320 --> 00:16:18,880
+Anyway, thank you very much.
+
+353
+00:16:18,880 --> 00:16:20,400
+Appreciate it, and I'll be around
+
+354
+00:16:20,400 --> 00:16:21,640
+if you have any questions.
+
+355
+00:16:21,640 --> 00:16:22,479
+Thank you.
+
+356
+00:16:22,479 --> 00:16:23,320
+Thank you.
+
+357
+00:16:23,320 --> 00:16:24,159
+Thank you.
+
+358
+00:16:24,159 --> 00:16:25,000
+Thank you.
+
+359
+00:16:25,000 --> 00:16:25,840
+Thank you.
+
+360
+00:16:25,840 --> 00:16:26,679
+Thank you.
+
+361
+00:16:26,679 --> 00:16:27,520
+Thank you.
+
+362
+00:16:27,520 --> 00:16:28,359
+Thank you.
+
+363
+00:16:28,359 --> 00:16:29,200
+Thank you.
+
+364
+00:16:29,200 --> 00:16:30,039
+Thank you.
+
+365
+00:16:30,039 --> 00:16:30,880
+Thank you.
+
+366
+00:16:30,880 --> 00:16:31,719
+Thank you.
+
+367
+00:16:31,719 --> 00:16:32,559
+Thank you.
+
+368
+00:16:32,640 --> 00:16:34,320
+So, I've been skiing for 20 years now.
+
+369
+00:16:34,320 --> 00:16:37,280
+I've skied some of the pierce powder in Mammoth, California
+
+370
+00:16:37,280 --> 00:16:39,619
+and anywhere I can find snow in Arizona.
+
+371
+00:16:40,719 --> 00:16:42,960
+When I get back from my weekend adventures,
+
+372
+00:16:42,960 --> 00:16:45,960
+all my priceless gear ends up shoved in a closet
+
+373
+00:16:45,960 --> 00:16:49,080
+or stuffed in some smelly, dirty bag.
+
+374
+00:16:49,080 --> 00:16:53,200
+This is because current equipment organizers
+
+375
+00:16:53,359 --> 00:16:55,919
+do not provide the values and needs
+
+376
+00:16:55,919 --> 00:16:58,280
+of outdoor enthusiasts.
+
+377
+00:16:58,280 --> 00:16:59,599
+They are poorly built.
+
+378
+00:16:59,599 --> 00:17:01,479
+They are made to be tucked away.
+
+379
+00:17:01,479 --> 00:17:03,559
+They're not the right fit for the job
+
+380
+00:17:03,559 --> 00:17:05,040
+and they're built with little thought
+
+381
+00:17:05,040 --> 00:17:07,520
+into how they impact our environment.
+
+382
+00:17:07,520 --> 00:17:10,880
+This is why, at Strax Gear, we created the Strax Rack.
+
+383
+00:17:10,880 --> 00:17:12,439
+I'm gonna pass this around now.
+
+384
+00:17:13,800 --> 00:17:18,040
+The Strax Rack is built to deliver true versatility
+
+385
+00:17:18,959 --> 00:17:20,400
+and empower the user.
+
+386
+00:17:20,400 --> 00:17:23,239
+It is a fragment of the size, offering twice the utility
+
+387
+00:17:23,239 --> 00:17:25,920
+and is three times as environmentally friendly.
+
+388
+00:17:26,839 --> 00:17:29,640
+The rack's user-centric design makes it effortless
+
+389
+00:17:29,640 --> 00:17:33,839
+to store and display all types of adventure gear.
+
+390
+00:17:33,839 --> 00:17:36,239
+Now, what's really cool about the design
+
+391
+00:17:36,239 --> 00:17:37,359
+is the product is built
+
+392
+00:17:37,359 --> 00:17:40,319
+from a repurposed ski factory material,
+
+393
+00:17:40,319 --> 00:17:42,400
+that material being mosso bamboo,
+
+394
+00:17:42,400 --> 00:17:44,880
+which is one of the most eco-friendly
+
+395
+00:17:44,880 --> 00:17:46,719
+building materials on the planet.
+
+396
+00:17:46,719 --> 00:17:49,880
+Unlike trees, mosso bamboo does not die after harvesting
+
+397
+00:17:49,880 --> 00:17:52,680
+and grows at an astonishingly fast rate.
+
+398
+00:17:53,839 --> 00:17:55,920
+Our users love the product too,
+
+399
+00:17:55,920 --> 00:17:57,760
+but more importantly, what we have found,
+
+400
+00:17:57,760 --> 00:18:01,000
+our users are taking their gear out of their closets
+
+401
+00:18:01,000 --> 00:18:03,199
+and garages and putting it on display
+
+402
+00:18:03,199 --> 00:18:04,880
+using the Strax Rack.
+
+403
+00:18:07,359 --> 00:18:10,719
+In the U.S., 60% of adults
+
+404
+00:18:10,719 --> 00:18:13,079
+consider themselves outdoor consumers
+
+405
+00:18:13,079 --> 00:18:16,839
+and those consumers spent over $184 billion
+
+406
+00:18:16,839 --> 00:18:19,760
+on outdoor gear in 2017.
+
+407
+00:18:19,760 --> 00:18:22,640
+They also spent $17 billion
+
+408
+00:18:22,640 --> 00:18:26,359
+on home organization products in 2017 as well.
+
+409
+00:18:26,400 --> 00:18:27,719
+But more importantly,
+
+410
+00:18:27,719 --> 00:18:30,560
+consumers desire sustainable offerings
+
+411
+00:18:30,560 --> 00:18:33,119
+and they're willing to pay a premium for it.
+
+412
+00:18:33,119 --> 00:18:36,800
+They also desire in-plane site home organization products
+
+413
+00:18:36,800 --> 00:18:39,839
+rather than products built to be kept out of view.
+
+414
+00:18:40,719 --> 00:18:42,719
+The Strax Rack is built
+
+415
+00:18:42,719 --> 00:18:44,880
+for anyone passionate about their gear.
+
+416
+00:18:44,880 --> 00:18:47,239
+This can be skaters, rock climbers,
+
+417
+00:18:47,239 --> 00:18:49,079
+hockey players, and many more.
+
+418
+00:18:49,079 --> 00:18:51,359
+But initially, we are targeting the skiing,
+
+419
+00:18:51,359 --> 00:18:53,680
+snowboarding, and mountain biking community.
+
+420
+00:18:56,439 --> 00:19:00,040
+We are leveraging low-cost marketing opportunities
+
+421
+00:19:00,040 --> 00:19:01,520
+through social media platforms
+
+422
+00:19:01,520 --> 00:19:04,040
+as well as engaging in the outdoor community
+
+423
+00:19:04,040 --> 00:19:06,800
+through outdoor events and trade shows.
+
+424
+00:19:06,800 --> 00:19:08,280
+When customers hear of us,
+
+425
+00:19:08,280 --> 00:19:11,400
+they can purchase our product directly online.
+
+426
+00:19:11,400 --> 00:19:14,520
+Our product comes milled in pieces
+
+427
+00:19:14,520 --> 00:19:18,359
+from the Slant Skis factory in the Tahoe area
+
+428
+00:19:18,359 --> 00:19:20,839
+where then Strax assembles, finishes the product,
+
+429
+00:19:20,839 --> 00:19:23,599
+and sends them directly to our consumers.
+
+430
+00:19:24,599 --> 00:19:26,359
+Currently in the marketplace,
+
+431
+00:19:26,359 --> 00:19:28,760
+equipment organizers do not support the needs
+
+432
+00:19:28,760 --> 00:19:31,439
+and values of outdoor consumers.
+
+433
+00:19:31,439 --> 00:19:33,560
+Although they can store and display
+
+434
+00:19:33,560 --> 00:19:36,400
+a variety of outdoor equipment,
+
+435
+00:19:36,400 --> 00:19:38,520
+none of them are built to store and display
+
+436
+00:19:38,520 --> 00:19:41,359
+the majority of wearable gear.
+
+437
+00:19:41,359 --> 00:19:43,880
+What we have found is that outdoor users
+
+438
+00:19:43,880 --> 00:19:46,640
+desire versatile, durable products
+
+439
+00:19:46,640 --> 00:19:49,800
+built from sustainable companies
+
+440
+00:19:50,800 --> 00:19:53,560
+and they're willing to pay a premium for these features.
+
+441
+00:19:54,599 --> 00:19:58,000
+Our talented team is currently looking to expand.
+
+442
+00:19:58,000 --> 00:20:00,640
+My background is in product design
+
+443
+00:20:00,640 --> 00:20:03,719
+with an emphasis on outdoor product development.
+
+444
+00:20:03,719 --> 00:20:05,479
+Our director of sales, Sam,
+
+445
+00:20:05,479 --> 00:20:09,160
+has worked for two other startups as sales director,
+
+446
+00:20:09,160 --> 00:20:10,560
+and we also have Nick,
+
+447
+00:20:10,560 --> 00:20:13,119
+who has a background in digital design
+
+448
+00:20:13,119 --> 00:20:14,439
+and social media strategy,
+
+449
+00:20:14,439 --> 00:20:18,640
+making him our digital marketing director.
+
+450
+00:20:18,640 --> 00:20:20,000
+More importantly, though,
+
+451
+00:20:20,000 --> 00:20:22,719
+we have four superstar mentors helping us out
+
+452
+00:20:22,800 --> 00:20:25,680
+with 75 years of business development
+
+453
+00:20:25,680 --> 00:20:27,520
+and startup experience.
+
+454
+00:20:27,520 --> 00:20:29,119
+But even with all this help,
+
+455
+00:20:29,119 --> 00:20:31,400
+we still have run into so many challenges
+
+456
+00:20:31,400 --> 00:20:32,800
+in just four months.
+
+457
+00:20:33,839 --> 00:20:36,359
+We have experienced everything from manufacturers
+
+458
+00:20:36,359 --> 00:20:39,000
+not holding up their end of a contract,
+
+459
+00:20:39,000 --> 00:20:43,560
+even to a fallout with previous original co-founders.
+
+460
+00:20:45,319 --> 00:20:47,520
+But one of the biggest things I've learned
+
+461
+00:20:47,520 --> 00:20:49,719
+over the past four months starting a company
+
+462
+00:20:49,719 --> 00:20:51,079
+is that team is everything.
+
+463
+00:20:51,079 --> 00:20:52,520
+If you have the right team,
+
+464
+00:20:52,520 --> 00:20:56,119
+you can work through almost any challenge put in your way.
+
+465
+00:20:56,119 --> 00:20:59,359
+You're also going to spend twice as much money as you think,
+
+466
+00:20:59,359 --> 00:21:02,839
+and it's gonna take you three times longer than you think.
+
+467
+00:21:02,839 --> 00:21:05,000
+But if you're passionate about what you're doing,
+
+468
+00:21:05,000 --> 00:21:06,760
+you're gonna have a blast doing it.
+
+469
+00:21:06,760 --> 00:21:07,959
+So far, I have.
+
+470
+00:21:09,040 --> 00:21:09,959
+That is all.
+
+471
+00:21:09,959 --> 00:21:12,040
+Thank you so much for listening in.
+
+472
+00:21:12,040 --> 00:21:14,199
+I'm gonna open it up to questions now.
+
+473
+00:21:14,319 --> 00:21:15,959
+Any questions.
+
+474
+00:21:15,959 --> 00:21:18,959
+Or any suggestions about future projects,
+
+475
+00:21:18,959 --> 00:21:20,180
+have me know below,
+
+476
+00:21:20,180 --> 00:21:21,500
+and saying goodbye is the stupidest thing
+
+477
+00:21:21,500 --> 00:21:23,459
+to ever happen to you.
+
+478
+00:21:28,459 --> 00:21:30,079
+And thank you on behalf of all the staff
+
+479
+00:21:30,079 --> 00:21:32,579
+we've worked with over these last few years.
+
+480
+00:21:32,579 --> 00:21:34,119
+We'll end this saute now.
+
+481
+00:21:34,119 --> 00:21:36,420
+See you next time on Stay tuned.
+
+482
+00:21:36,420 --> 00:21:38,319
+All the best.
+
+483
+00:21:38,319 --> 00:21:39,160
+Bye.
+
+

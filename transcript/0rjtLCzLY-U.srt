@@ -1,0 +1,1425 @@
+1
+00:00:00,000 --> 00:00:10,160
+Hey, welcome back.
+
+2
+00:00:10,160 --> 00:00:11,160
+This is How We Innovate.
+
+3
+00:00:11,160 --> 00:00:14,840
+This is part two of a series with Gary Labaza.
+
+4
+00:00:14,840 --> 00:00:21,920
+So we just heard a great overview about the ways he led engineering and business teams
+
+5
+00:00:21,920 --> 00:00:29,820
+at his company and how they won some pretty fantastic market share with a really innovative
+
+6
+00:00:29,820 --> 00:00:30,820
+product.
+
+7
+00:00:30,820 --> 00:00:33,740
+So, Sruthi, I know you have some questions.
+
+8
+00:00:33,740 --> 00:00:39,500
+You want to jump in first and we'll pick Gary's brain a little bit on some of the finer details
+
+9
+00:00:39,500 --> 00:00:40,500
+here.
+
+10
+00:00:40,500 --> 00:00:41,500
+Hi, Gary.
+
+11
+00:00:41,500 --> 00:00:48,900
+I think the innovation through time was the best message delivered.
+
+12
+00:00:48,900 --> 00:00:55,740
+And we feel that it has given a very good insight into how we should innovate and execute
+
+13
+00:00:55,740 --> 00:00:59,139
+in our future ventures.
+
+14
+00:00:59,139 --> 00:01:02,860
+And I just have a quick question.
+
+15
+00:01:02,860 --> 00:01:10,739
+So when it comes to agriculture or like in general, the industry you are looking at,
+
+16
+00:01:10,739 --> 00:01:16,180
+what do you think would be the biggest challenge for any person?
+
+17
+00:01:16,180 --> 00:01:22,580
+Yeah, well, right now, I mean, it depends on your consumer.
+
+18
+00:01:22,580 --> 00:01:33,379
+And I would say that the residential consumer space in the current era is really experiencing
+
+19
+00:01:33,379 --> 00:01:38,820
+a lot of new technology in battery-driven products.
+
+20
+00:01:38,820 --> 00:01:44,300
+And so it's an interesting parallel to automotive, right?
+
+21
+00:01:44,300 --> 00:01:49,860
+Automotive is doing, if you see all the television commercials, you know, all the automotive
+
+22
+00:01:49,860 --> 00:01:56,980
+things are pitching battery-driven products, but they still sell a lot of gas.
+
+23
+00:01:56,980 --> 00:02:05,019
+And it's a challenge when you have an installed gas-driven business that you react to the
+
+24
+00:02:05,019 --> 00:02:07,620
+change in technology and provide that to a consumer.
+
+25
+00:02:07,620 --> 00:02:13,259
+And the consumer, while they know a lot about gas, especially if they've been in the industry,
+
+26
+00:02:13,259 --> 00:02:18,539
+they know what to rely on if they go out and mow their lawn.
+
+27
+00:02:18,539 --> 00:02:25,259
+They don't know much about a battery offering, yet they're proliferating like crazy.
+
+28
+00:02:25,259 --> 00:02:32,619
+So you have to convince a consumer that the product will do the job that they want done.
+
+29
+00:02:32,619 --> 00:02:36,580
+So I think the industry is facing that challenge right now.
+
+30
+00:02:36,580 --> 00:02:41,020
+And then a commercial cutter, they make their living based on that.
+
+31
+00:02:41,020 --> 00:02:45,880
+So they're a little even more skeptical, and they consume a lot more power.
+
+32
+00:02:45,880 --> 00:02:52,960
+So their consumption of the power driving the lawnmower is eight hours a day, whereas
+
+33
+00:02:52,960 --> 00:02:57,039
+a consumer will do it, you know, one hour a week or maybe two hours.
+
+34
+00:02:57,039 --> 00:02:59,160
+So the demand is not as high.
+
+35
+00:02:59,160 --> 00:03:06,080
+And I think it's always the evolution of technology that manufacturers and, you know, branded
+
+36
+00:03:06,080 --> 00:03:14,360
+companies need to keep pace with to be competitive and convince the consumer that they're offering
+
+37
+00:03:14,360 --> 00:03:16,520
+a product that gets the job done.
+
+38
+00:03:16,520 --> 00:03:18,440
+So hopefully that answers your question.
+
+39
+00:03:18,440 --> 00:03:27,520
+But yeah, it's an interesting time, right, because the battery-driven solutions can be
+
+40
+00:03:27,520 --> 00:03:31,320
+thought of differently than maybe a gas-driven lawnmower.
+
+41
+00:03:31,320 --> 00:03:33,919
+There are different ways to make them work.
+
+42
+00:03:33,919 --> 00:03:39,720
+So it's an exciting time, yet a nerve-wracking time at the same point.
+
+43
+00:03:39,720 --> 00:03:40,720
+Great.
+
+44
+00:03:40,720 --> 00:03:41,720
+Great question.
+
+45
+00:03:41,720 --> 00:03:42,720
+Yeah.
+
+46
+00:03:42,720 --> 00:03:43,720
+Saphira?
+
+47
+00:03:44,080 --> 00:03:45,080
+Yeah.
+
+48
+00:03:45,080 --> 00:03:46,080
+Hi, Gary.
+
+49
+00:03:46,080 --> 00:03:47,080
+Thank you for the presentation.
+
+50
+00:03:47,080 --> 00:03:48,080
+It was really cool.
+
+51
+00:03:48,080 --> 00:03:49,279
+I have a few specific questions.
+
+52
+00:03:49,279 --> 00:03:55,119
+My first one is, you said that the primary market was initially the riding residential
+
+53
+00:03:55,119 --> 00:04:02,600
+mowers, and then you guys were the first to come up with the zero-turn mower.
+
+54
+00:04:02,600 --> 00:04:06,559
+How did the process look like when you found out that people needed a zero-turn mower?
+
+55
+00:04:06,559 --> 00:04:10,839
+Like, was that a personal experience, or was it people coming and telling you, or did you
+
+56
+00:04:10,839 --> 00:04:13,020
+go out and ask people?
+
+57
+00:04:13,020 --> 00:04:15,380
+How did you figure out that they needed that?
+
+58
+00:04:15,380 --> 00:04:23,100
+Yeah, that's a very insightful question, because I'm not sure that it's a little bit like an
+
+59
+00:04:23,100 --> 00:04:24,100
+iPod.
+
+60
+00:04:24,100 --> 00:04:26,739
+Does anybody know what an iPod is?
+
+61
+00:04:26,739 --> 00:04:31,739
+No one ever asked for an iPod, but we're glad Apple came out with it, and then the iPhone
+
+62
+00:04:31,739 --> 00:04:33,500
+to follow.
+
+63
+00:04:33,500 --> 00:04:42,459
+I think it was more of just knowing the marketplace and the fact that people, even though they
+
+64
+00:04:42,459 --> 00:04:49,700
+were residential, they weren't doing it for work, we knew the marketplace was getting
+
+65
+00:04:49,700 --> 00:04:52,040
+more and more starved for time.
+
+66
+00:04:52,040 --> 00:04:58,459
+They wanted to spend less time doing chores and things in the yard, but they wanted the
+
+67
+00:04:58,459 --> 00:04:59,459
+yard, right?
+
+68
+00:04:59,459 --> 00:05:00,459
+Correct.
+
+69
+00:05:00,459 --> 00:05:05,660
+They didn't want to abandon that nice space to enjoy with their family.
+
+70
+00:05:05,660 --> 00:05:12,779
+We could just sense that with the kind of evolution of two-income households, but still
+
+71
+00:05:12,779 --> 00:05:14,859
+doing everything, right?
+
+72
+00:05:14,859 --> 00:05:21,299
+Involved in sports, involved in work, involved in taking care of the basics of life, that
+
+73
+00:05:21,299 --> 00:05:25,579
+there was just this sentiment that came out of our research that that was an emerging
+
+74
+00:05:25,579 --> 00:05:28,660
+trend.
+
+75
+00:05:28,660 --> 00:05:35,100
+We were the first to come up with a residential zero-turn, and not the commercial side.
+
+76
+00:05:35,100 --> 00:05:38,420
+Just to be clear, I don't want people to think that I'm claiming that we did something
+
+77
+00:05:38,420 --> 00:05:40,179
+we didn't do.
+
+78
+00:05:40,179 --> 00:05:44,619
+It was more just by studying the space, and I talked a little bit before about taking
+
+79
+00:05:44,619 --> 00:05:48,500
+external opportunity and marrying it with internal capability.
+
+80
+00:05:48,500 --> 00:05:50,140
+We were a scaled business.
+
+81
+00:05:50,140 --> 00:05:59,100
+We did things in a lot of volume, so we knew how to take a very technical, durable product
+
+82
+00:05:59,100 --> 00:06:04,700
+and find the things to scale back on to make it affordable to a consumer.
+
+83
+00:06:04,700 --> 00:06:12,339
+It was a combination of that, studying consumer trends, and then trying some stuff.
+
+84
+00:06:12,339 --> 00:06:16,700
+We were a privately-held company, so they were entrepreneurial in nature, and they liked
+
+85
+00:06:16,700 --> 00:06:17,700
+to try stuff.
+
+86
+00:06:17,700 --> 00:06:19,700
+It was like, we can do that.
+
+87
+00:06:19,700 --> 00:06:22,940
+I was like, I hope we can do that.
+
+88
+00:06:22,940 --> 00:06:28,459
+It was more about just a combination of knowing external opportunity and internal capability,
+
+89
+00:06:28,820 --> 00:06:33,540
+and it really was just ... It's hard to imagine, I'm sure you folks are like, I'm busy all
+
+90
+00:06:33,540 --> 00:06:34,540
+the time.
+
+91
+00:06:34,540 --> 00:06:36,540
+I got all things going on.
+
+92
+00:06:36,540 --> 00:06:43,459
+When that emerged, it's probably more in the 80s and 90s of two-income houses, and just
+
+93
+00:06:43,459 --> 00:06:48,339
+people working eight or 10 hours a day, and then having to take care of stuff.
+
+94
+00:06:48,339 --> 00:06:51,019
+The time saving on a zero-turn is significant.
+
+95
+00:06:51,019 --> 00:06:52,019
+So yeah.
+
+96
+00:06:52,019 --> 00:06:53,019
+Thank you.
+
+97
+00:06:53,019 --> 00:06:56,019
+Zafira, you said you had a few questions?
+
+98
+00:06:56,019 --> 00:06:57,019
+Yeah.
+
+99
+00:06:57,019 --> 00:06:58,019
+You want me to keep going?
+
+100
+00:06:58,579 --> 00:06:59,579
+Yeah, keep going.
+
+101
+00:06:59,579 --> 00:07:00,579
+Sure.
+
+102
+00:07:00,579 --> 00:07:01,579
+Let me have it.
+
+103
+00:07:01,579 --> 00:07:05,660
+My next question was, you said that all these other competitors entered the market after
+
+104
+00:07:05,660 --> 00:07:10,420
+you guys had created the zero-turn, the residential one.
+
+105
+00:07:10,420 --> 00:07:14,899
+I just had a question about whether you guys had patented it at all.
+
+106
+00:07:14,899 --> 00:07:19,019
+I don't know a lot about patents necessarily, but I know patents are a bit more applicable
+
+107
+00:07:19,019 --> 00:07:21,380
+in actual products like that.
+
+108
+00:07:21,380 --> 00:07:25,179
+So patenting that technology, is that something you guys did?
+
+109
+00:07:25,179 --> 00:07:27,200
+There are certain things we can patent.
+
+110
+00:07:27,200 --> 00:07:33,720
+Like I showed you a zero-turn with a steering wheel, and we owned a patent on that.
+
+111
+00:07:33,720 --> 00:07:38,679
+I'm not sure if it wasn't patentable, or we didn't patent it.
+
+112
+00:07:38,679 --> 00:07:45,519
+I'm not really sure, but I would suggest that because it was done in the commercial space,
+
+113
+00:07:45,519 --> 00:07:51,720
+that there were probably prior patents and prior IP on that, and we were able to apply
+
+114
+00:07:51,720 --> 00:07:59,079
+it in the consumer space, but it was already in the market, in a different market segment.
+
+115
+00:07:59,079 --> 00:08:03,519
+So it was difficult to patent, would be my guess, although I wasn't as deep into product
+
+116
+00:08:03,519 --> 00:08:07,239
+development as I am now, but that's a great question.
+
+117
+00:08:07,239 --> 00:08:11,119
+Because there are things like, it's called synchro-steer technology.
+
+118
+00:08:11,119 --> 00:08:17,959
+If you look at that platform, what ends up happening is, it's controlled by these sticks,
+
+119
+00:08:17,959 --> 00:08:20,959
+I call them, but there are other terms for them, I forget.
+
+120
+00:08:21,480 --> 00:08:26,640
+You basically pull back on one, and it stops this wheel from turning, and you accelerate
+
+121
+00:08:26,640 --> 00:08:32,200
+on this one, and it just turns the unit because this one's moving, and that one's not.
+
+122
+00:08:32,200 --> 00:08:36,840
+So we figured out how to do that with a steering wheel, because a lot more people are comfortable
+
+123
+00:08:36,840 --> 00:08:41,239
+doing that, and there's this cuckoo clock gear system underneath it, that has all these
+
+124
+00:08:41,239 --> 00:08:43,440
+oblong gears, it's really cool.
+
+125
+00:08:43,440 --> 00:08:46,799
+And we do have patented technology on that, which we've successfully defended against
+
+126
+00:08:46,799 --> 00:08:47,799
+some of our competitors.
+
+127
+00:08:48,799 --> 00:08:53,520
+That's a great question, interesting, interesting story.
+
+128
+00:08:53,520 --> 00:09:00,200
+So these two students are representative of literally hundreds, if not thousands, of student
+
+129
+00:09:00,200 --> 00:09:03,520
+entrepreneurs at Arizona State University.
+
+130
+00:09:03,520 --> 00:09:08,799
+And specifically within this program, the MSIVD program, the entire cohort are launching
+
+131
+00:09:08,799 --> 00:09:13,200
+new products, new services, new ventures, and in fact, these two, I know, are working
+
+132
+00:09:13,200 --> 00:09:21,200
+on ventures that are in the residential kind of food service space, or I don't know how
+
+133
+00:09:21,200 --> 00:09:27,440
+we want to classify that, but they're learning, you know, not only some of these methods that
+
+134
+00:09:27,440 --> 00:09:34,280
+you refer to about engaging customers, and working with folks that complement their skills,
+
+135
+00:09:34,280 --> 00:09:39,679
+whether they're technical skills, or business skills, or design skills.
+
+136
+00:09:39,679 --> 00:09:46,080
+So I wonder if we can, I love that you shared this idea of leveraging a BHAG, a Big Hairy
+
+137
+00:09:46,080 --> 00:09:51,559
+Audacious Goal, to communicate, you know, where you're going, and what the ultimate
+
+138
+00:09:51,559 --> 00:09:53,559
+outcomes should be.
+
+139
+00:09:53,559 --> 00:09:58,679
+So kudos to Jim Collins, the author of that particular book.
+
+140
+00:09:58,679 --> 00:10:03,359
+So could you talk a little bit more about your leadership philosophy, your leadership
+
+141
+00:10:03,359 --> 00:10:09,239
+methodology, especially as it relates to, you know, creating a new product, and ultimately
+
+142
+00:10:09,239 --> 00:10:14,200
+bringing it to market successfully, as these two and many others are doing within our audience?
+
+143
+00:10:14,200 --> 00:10:20,080
+Yeah, I mean, a lot of my management philosophy stems from Good to Great, and, you know,
+
+144
+00:10:20,080 --> 00:10:25,719
+Built to Last, which is a Jim Collins book, but, you know, having BHAGs are really important.
+
+145
+00:10:25,719 --> 00:10:33,520
+So the framework for, you know, an overall business strategy, and how you move forward,
+
+146
+00:10:33,520 --> 00:10:37,880
+was really framed by a lot of principles in that book, which is kind of an aged old book now,
+
+147
+00:10:37,880 --> 00:10:40,960
+but it stood the test of time, right?
+
+148
+00:10:40,960 --> 00:10:47,599
+But, you know, he didn't talk about consumer centricity in there, but really, you know,
+
+149
+00:10:47,599 --> 00:10:52,640
+that's a big piece of it, is you're not solving a consumer problem, then your reason for being
+
+150
+00:10:52,640 --> 00:10:55,840
+is going to continue to get minimized.
+
+151
+00:10:55,840 --> 00:11:01,719
+But I think, you know, high performance leadership teams are really, really critical, and I think
+
+152
+00:11:01,719 --> 00:11:08,520
+that, you know, developing the right team and team chemistry to put around you is really important.
+
+153
+00:11:08,520 --> 00:11:10,919
+You have to know your own strengths and weaknesses.
+
+154
+00:11:10,919 --> 00:11:15,440
+I always say I'm just a simple Polish accountant from the east side of Cleveland, but somehow
+
+155
+00:11:15,440 --> 00:11:20,320
+I made my way, and I think it had a lot to do with putting the right people around me
+
+156
+00:11:20,320 --> 00:11:25,359
+to complement my skills, in particular, as a leader.
+
+157
+00:11:25,359 --> 00:11:29,880
+And then believing in people and saying, hey, listen, you know, we're all on this growth
+
+158
+00:11:29,880 --> 00:11:34,760
+journey of learning, you know, how to do different things and working in a business
+
+159
+00:11:34,760 --> 00:11:38,840
+world that is not, you know, it's an evolving discipline.
+
+160
+00:11:38,840 --> 00:11:40,960
+There's no perfect science to it.
+
+161
+00:11:40,960 --> 00:11:47,320
+So you have to grow your people along with you and challenge them to commit to that,
+
+162
+00:11:47,320 --> 00:11:48,320
+you know?
+
+163
+00:11:48,320 --> 00:11:53,640
+You're not going to be the same person, you know, 10 years from now as you are now, and,
+
+164
+00:11:53,640 --> 00:11:57,799
+you know, realize that you can make the most of it, or you can just let it go, but, you
+
+165
+00:11:57,799 --> 00:11:58,799
+know, make the most.
+
+166
+00:11:58,799 --> 00:12:01,679
+He said to me, you're going to work at least eight hours a day, so you might as well optimize
+
+167
+00:12:01,679 --> 00:12:02,679
+the whole thing.
+
+168
+00:12:02,679 --> 00:12:03,679
+Sure.
+
+169
+00:12:03,679 --> 00:12:09,559
+Seems sound to me, so let's go get my master's and do a lot of different things, and it's
+
+170
+00:12:09,559 --> 00:12:10,640
+turned out really good.
+
+171
+00:12:10,640 --> 00:12:15,880
+So I think high-performance leadership team, there's an author by the name of Len Cioni
+
+172
+00:12:15,880 --> 00:12:18,599
+talks about how you build a team.
+
+173
+00:12:18,599 --> 00:12:20,400
+He wrote Five Dysfunctions of Team.
+
+174
+00:12:20,400 --> 00:12:26,960
+Those principles are rock solid in terms of just how you have, you know, trust, you have
+
+175
+00:12:26,960 --> 00:12:34,960
+conflict, you know, but you do it in a very organized way, and nothing's ever personal.
+
+176
+00:12:34,960 --> 00:12:36,599
+I think that's really big.
+
+177
+00:12:36,599 --> 00:12:46,280
+I'm really big on building a strategy and empowering people on how to be very tied into
+
+178
+00:12:46,280 --> 00:12:48,440
+knowing what their role in that strategy is.
+
+179
+00:12:48,440 --> 00:12:55,520
+We're a very large business, Stanley, we have 50,000 employees, and MTD had like 6,000,
+
+180
+00:12:55,520 --> 00:13:01,919
+so it's really important that you have a vision and a strategy and that you involve people
+
+181
+00:13:01,919 --> 00:13:08,320
+in that strategy development so that when you finalize it, everybody's bought in, they
+
+182
+00:13:08,320 --> 00:13:15,239
+agree or disagree, but they had a voice, and then they know their role in that strategy.
+
+183
+00:13:15,239 --> 00:13:18,760
+The brand team knows they've got to deliver the branding message on this, the engineering
+
+184
+00:13:18,760 --> 00:13:23,799
+team knows they've got to get this product to market to hit the targets that we needed
+
+185
+00:13:23,799 --> 00:13:27,559
+to do, the sales team knows they've got to go get it placed, and they're all trying to
+
+186
+00:13:27,559 --> 00:13:29,239
+place the same thing.
+
+187
+00:13:29,239 --> 00:13:32,039
+That alignment is so impactful.
+
+188
+00:13:32,039 --> 00:13:36,119
+I've been so convicted about that.
+
+189
+00:13:36,119 --> 00:13:41,320
+I have these crazy cascade spreadsheets, you know, because I'm an accountant, right?
+
+190
+00:13:41,320 --> 00:13:45,960
+So it's like, you know, here's our overall goals, and here's how it goes into each function,
+
+191
+00:13:45,960 --> 00:13:48,359
+and my admin assistant would ask me, really?
+
+192
+00:13:48,359 --> 00:13:49,359
+How do I do this?
+
+193
+00:13:49,359 --> 00:13:51,599
+Well, you help me with this, you help me with that, you help me with that, you make a big
+
+194
+00:13:51,599 --> 00:13:52,599
+impact on this.
+
+195
+00:13:52,919 --> 00:13:56,119
+As much as the engineer designing the Ultima does.
+
+196
+00:13:56,119 --> 00:14:02,000
+So having that kind of alignment throughout the organization so that everybody's focused
+
+197
+00:14:02,000 --> 00:14:07,679
+on the same thing, you know, is really mission critical.
+
+198
+00:14:07,679 --> 00:14:11,799
+So getting the right people on the bus, as Jim Collins says, the bus has to have a bus
+
+199
+00:14:11,799 --> 00:14:17,880
+driver, and I think we have some photos of you driving the proverbial bus.
+
+200
+00:14:17,880 --> 00:14:19,960
+Let's take a look at these.
+
+201
+00:14:19,960 --> 00:14:20,960
+What are we looking at here?
+
+202
+00:14:21,320 --> 00:14:26,039
+I talked about strategy development, and so we would have a strategy session, and, you
+
+203
+00:14:26,039 --> 00:14:30,159
+know, I'd want to do a boring strategy team, but my marketing folks, they have a different
+
+204
+00:14:30,159 --> 00:14:31,159
+idea, right?
+
+205
+00:14:31,159 --> 00:14:35,719
+So we're like, well, let's create a theme for the strategy sessions.
+
+206
+00:14:35,719 --> 00:14:38,000
+We used to do them in Nashville.
+
+207
+00:14:38,000 --> 00:14:41,599
+And you know, so one year the theme was, let's get to the next level, because we were in
+
+208
+00:14:41,599 --> 00:14:43,359
+a profit improvement kick.
+
+209
+00:14:43,359 --> 00:14:50,080
+And so we used the Jumanji theme, and my team there, you know, was very gracious to letting
+
+210
+00:14:50,400 --> 00:14:55,559
+the marketing team, you know, put them in Jumanji uniforms, and I was just, I was the
+
+211
+00:14:55,559 --> 00:15:01,880
+leader of the, you know, I was the leader of the exploration, you know, trying to find
+
+212
+00:15:01,880 --> 00:15:02,880
+that.
+
+213
+00:15:02,880 --> 00:15:03,880
+That's a great analogy.
+
+214
+00:15:03,880 --> 00:15:04,880
+That emerald jewel.
+
+215
+00:15:04,880 --> 00:15:09,559
+And then the next year, you know, sometimes you have to be a superhero, right?
+
+216
+00:15:09,559 --> 00:15:13,719
+So I was Captain America, because I was President of the Americas, and my team were all the
+
+217
+00:15:13,719 --> 00:15:19,239
+other superheroes, and it was, I think it was called the Endgame, and that was the final
+
+218
+00:15:19,400 --> 00:15:24,159
+year before we knew we were going to get sold, and we knew, okay, this is the final push
+
+219
+00:15:24,159 --> 00:15:25,840
+to that endgame, you know?
+
+220
+00:15:25,840 --> 00:15:30,000
+It's a little bittersweet there, but, you know, I don't come up with these things.
+
+221
+00:15:30,000 --> 00:15:31,000
+They do, you know?
+
+222
+00:15:31,000 --> 00:15:36,119
+And then I was, I always like to celebrate our successes, so we have a dealer convention.
+
+223
+00:15:36,119 --> 00:15:42,400
+Every year, 1,500 dealers come to Nashville or Cleveland or something, and so I was very
+
+224
+00:15:42,400 --> 00:15:45,960
+famous for throwing t-shirts out to, you know, have some fun, you know?
+
+225
+00:15:45,960 --> 00:15:50,159
+It's like, I guess it's from my Cleveland Cavs root, you know, doing all that, so.
+
+226
+00:15:50,159 --> 00:15:54,840
+But I'm getting a little older, so they got me a t-shirt launcher gun, you know, so I
+
+227
+00:15:54,840 --> 00:16:00,559
+didn't pull out my shoulder, and, you know, so that's me, you know, celebrating our success
+
+228
+00:16:00,559 --> 00:16:05,080
+of the Ultima with our dealers.
+
+229
+00:16:05,080 --> 00:16:08,679
+I think I only spilled a couple drinks on people, and didn't take out any lights, and
+
+230
+00:16:08,679 --> 00:16:14,599
+then the Smart Alec, you know, marketing team, we give away turkeys every year for Thanksgiving,
+
+231
+00:16:14,599 --> 00:16:18,479
+so they kind of put that frozen turkey in there, but that's not real.
+
+232
+00:16:18,479 --> 00:16:19,479
+I wasn't launching turkeys.
+
+233
+00:16:19,479 --> 00:16:20,479
+I was just throwing t-shirts, you know?
+
+234
+00:16:20,479 --> 00:16:25,719
+I was like, that thing started going around during turkey, La Bas is going to be giving
+
+235
+00:16:25,719 --> 00:16:26,719
+away turkeys?
+
+236
+00:16:26,719 --> 00:16:27,719
+It's like, oh, gosh.
+
+237
+00:16:27,719 --> 00:16:31,520
+So you gotta, you gotta, you know, I was going to say, people say you have to have fun, and
+
+238
+00:16:31,520 --> 00:16:35,599
+I would say, you know, I don't know that I would say fun.
+
+239
+00:16:35,599 --> 00:16:39,000
+You have to learn how to enjoy what you do, because it's work, you know?
+
+240
+00:16:39,000 --> 00:16:41,159
+No matter what you do, it's work.
+
+241
+00:16:41,159 --> 00:16:47,039
+And fun, I think it's fun when you learn to enjoy it, but if the objective is just
+
+242
+00:16:47,039 --> 00:16:50,719
+fun, I don't know, that always keeps everybody focused.
+
+243
+00:16:50,719 --> 00:16:53,840
+So we learn how to enjoy ourselves while we're doing the work, you know?
+
+244
+00:16:53,840 --> 00:16:54,840
+I love it.
+
+245
+00:16:54,840 --> 00:16:56,479
+Thanks for sharing those photos with us.
+
+246
+00:16:56,479 --> 00:16:59,559
+Kudos to your marketing team for their Photoshop prowess.
+
+247
+00:16:59,559 --> 00:17:03,640
+My team members are probably going to get upset when this shows up somewhere.
+
+248
+00:17:03,640 --> 00:17:10,079
+We'll beg for permission, or beg for, thank you, forgiveness.
+
+249
+00:17:11,079 --> 00:17:12,560
+So let's get off of that.
+
+250
+00:17:12,560 --> 00:17:19,359
+So Sruti, do you want to wrap us up from the student ambassador side of the equation?
+
+251
+00:17:19,359 --> 00:17:20,359
+Yeah.
+
+252
+00:17:20,359 --> 00:17:24,160
+Gary, we're very new entrepreneurs, like startup people.
+
+253
+00:17:24,160 --> 00:17:29,719
+We don't have the, well, we have the market opportunity, we don't have the internal resource
+
+254
+00:17:29,719 --> 00:17:31,079
+to do that.
+
+255
+00:17:31,079 --> 00:17:35,119
+What kind of advice would you give us for new startups?
+
+256
+00:17:35,359 --> 00:17:42,280
+Yeah, so ironically, I am not a startup entrepreneur, but I've worked with two of the most successful
+
+257
+00:17:42,280 --> 00:17:44,319
+entrepreneurs in the city of Cleveland.
+
+258
+00:17:44,319 --> 00:17:49,000
+One was a hairdresser from the east side of Cleveland that turned his business into a
+
+259
+00:17:49,000 --> 00:17:54,400
+very large entity and sold it to Bristol-Myers Squibb, and ultimately it's with L'Oreal.
+
+260
+00:17:54,400 --> 00:17:58,439
+And then the other one was a much more mature business, 80 plus years in third generation
+
+261
+00:17:58,439 --> 00:18:02,160
+leadership, but they're all entrepreneurial in nature.
+
+262
+00:18:02,199 --> 00:18:10,439
+And what I would say to young entrepreneurs like yourself, number one, I talk about having
+
+263
+00:18:10,439 --> 00:18:13,239
+a clear vision of what you're trying to accomplish.
+
+264
+00:18:13,239 --> 00:18:19,199
+And I think the theory of victory, I put that in there specifically for folks like yourself.
+
+265
+00:18:19,199 --> 00:18:24,880
+You can have, I used to say to folks, an idea is not an initiative, an initiative is not
+
+266
+00:18:24,880 --> 00:18:25,880
+a business.
+
+267
+00:18:26,319 --> 00:18:31,560
+It's like you have to spend time while you're journeying through this, you know, creating
+
+268
+00:18:31,560 --> 00:18:36,760
+a compelling vision of what this business is going to look like.
+
+269
+00:18:36,760 --> 00:18:43,280
+Because whether it's a social business, you know, for social benefit or just pure for
+
+270
+00:18:43,280 --> 00:18:47,119
+profit, it still has to have positive cash flow, right?
+
+271
+00:18:47,119 --> 00:18:51,880
+So and in order to get off the ground, you're probably going to need to convince someone
+
+272
+00:18:51,880 --> 00:18:52,880
+to give you cash.
+
+273
+00:18:52,880 --> 00:18:58,280
+And the more compelling that theory of victory is, the more likely it is that you will get
+
+274
+00:18:58,280 --> 00:19:04,599
+support from, you know, capital markets or, you know, friends and family or whatever round
+
+275
+00:19:04,599 --> 00:19:07,239
+you're on to make that happen.
+
+276
+00:19:07,239 --> 00:19:08,239
+And that's not easy, right?
+
+277
+00:19:08,239 --> 00:19:09,239
+That's not easy.
+
+278
+00:19:09,239 --> 00:19:12,640
+That's why we spend a lot of time sitting in a room with a bunch of people trying to
+
+279
+00:19:12,640 --> 00:19:16,719
+make sure that strategy sound in a very mature business.
+
+280
+00:19:16,719 --> 00:19:21,520
+So in your space, you know, it's going to have to be a balance.
+
+281
+00:19:21,520 --> 00:19:27,680
+But ultimately, that theory of victory and that business case for how you win, I think,
+
+282
+00:19:27,680 --> 00:19:34,119
+from my perspective, is probably, you know, what I would offer as advice to you.
+
+283
+00:19:34,119 --> 00:19:38,599
+Just by spending a few time with you, I could say that how fun it is to enjoy the process
+
+284
+00:19:38,599 --> 00:19:40,239
+with you just by talking business.
+
+285
+00:19:40,239 --> 00:19:43,439
+So I hope I am to be in future.
+
+286
+00:19:43,439 --> 00:19:44,439
+Yeah.
+
+287
+00:19:44,439 --> 00:19:45,439
+Great.
+
+288
+00:19:45,439 --> 00:19:46,439
+Great.
+
+289
+00:19:47,160 --> 00:19:48,160
+Yeah.
+
+290
+00:19:48,160 --> 00:19:49,160
+I'm glad you mentioned that.
+
+291
+00:19:49,160 --> 00:19:56,719
+And thanks for that question, Sruti, because in my work in helping to coach up these future
+
+292
+00:19:56,719 --> 00:20:01,920
+entrepreneurs and industry leaders, right, managing, being an entrepreneur, managing
+
+293
+00:20:01,920 --> 00:20:05,920
+the innovation process inside an existing organization, we see a lot of our students
+
+294
+00:20:05,920 --> 00:20:12,560
+go in that direction or fluctuate between an entrepreneurial role and an intrapreneurial
+
+295
+00:20:12,560 --> 00:20:13,560
+role.
+
+296
+00:20:13,680 --> 00:20:14,680
+Right.
+
+297
+00:20:14,680 --> 00:20:19,280
+But in my methodology, I have seven C's of kind of entrepreneurial mindset or innovation
+
+298
+00:20:19,280 --> 00:20:23,680
+management, almost steps, and the very first C is care.
+
+299
+00:20:23,680 --> 00:20:28,680
+And I think it maps on with your advice just now of you've got to be able to articulate
+
+300
+00:20:28,680 --> 00:20:37,000
+that this is my reason for wanting to make the world a better place, whether it be through
+
+301
+00:20:37,000 --> 00:20:42,760
+residential food service or hair care or mowing lawns.
+
+302
+00:20:42,959 --> 00:20:47,680
+You've got to be passionate about it in order to get to those next levels of execution.
+
+303
+00:20:47,680 --> 00:20:49,839
+So great examples.
+
+304
+00:20:49,839 --> 00:20:53,079
+Now, purpose is really important.
+
+305
+00:20:53,079 --> 00:21:00,280
+And I think more today than in the past, everybody wants to connect to why am I doing this?
+
+306
+00:21:00,280 --> 00:21:09,000
+And the more you can get their heart connected to it, the more impact you'll have over time.
+
+307
+00:21:09,000 --> 00:21:15,239
+If I may wrap up, because this is, again, such a key aspect of our entrepreneurial training
+
+308
+00:21:15,239 --> 00:21:23,640
+at ASU is that integration and that deep contextual knowledge of the consumer market or the enterprise
+
+309
+00:21:23,640 --> 00:21:25,800
+market if you're B2B.
+
+310
+00:21:25,800 --> 00:21:29,959
+Would you be at liberty to kind of walk us through a little bit more tactically about
+
+311
+00:21:29,959 --> 00:21:37,000
+how your team that you brought together to develop the mower that won you number one
+
+312
+00:21:37,000 --> 00:21:41,719
+in innovation at Home Depot, how did they actually engage?
+
+313
+00:21:41,719 --> 00:21:48,079
+You mentioned focus groups, but we also saw in the video kind of door-to-door almost engagement.
+
+314
+00:21:48,079 --> 00:21:54,640
+Are you at liberty to share any of those tactics that your team uses inside a large organization
+
+315
+00:21:54,640 --> 00:21:55,640
+like yours?
+
+316
+00:21:55,640 --> 00:21:56,640
+No.
+
+317
+00:21:56,640 --> 00:22:00,239
+Damn, I knew you were going to push.
+
+318
+00:22:00,239 --> 00:22:06,880
+The point then, maybe you can help reinforce the point that being integrated with the end
+
+319
+00:22:06,880 --> 00:22:11,439
+consumer is absolutely key to, as you said, your success.
+
+320
+00:22:11,439 --> 00:22:12,880
+You knew you had a winner.
+
+321
+00:22:12,880 --> 00:22:16,599
+The only way you knew that was because you were getting that direct information back
+
+322
+00:22:16,599 --> 00:22:17,599
+from the market.
+
+323
+00:22:17,599 --> 00:22:18,599
+Right.
+
+324
+00:22:18,599 --> 00:22:19,599
+Yeah.
+
+325
+00:22:19,599 --> 00:22:25,719
+And it just goes to that point of throughout the development process, you cannot do the
+
+326
+00:22:25,719 --> 00:22:32,880
+work up front, dispatch your team to find the solution, and then assume it came out
+
+327
+00:22:32,880 --> 00:22:34,479
+the way you intended at the beginning.
+
+328
+00:22:34,479 --> 00:22:41,359
+Or the way that the consumer has a limited amount of tools to express what they want.
+
+329
+00:22:41,359 --> 00:22:48,119
+Focus groups are great, but they speak from one perspective, which is theirs.
+
+330
+00:22:48,119 --> 00:22:55,239
+Is that one perspective or that group of 10 or 20 scalable to a marketplace?
+
+331
+00:22:55,239 --> 00:22:59,719
+That's what the process we developed really figured out.
+
+332
+00:22:59,719 --> 00:23:03,439
+But we can't, I can't go into that.
+
+333
+00:23:03,439 --> 00:23:04,439
+I understand.
+
+334
+00:23:04,439 --> 00:23:05,959
+So we're learning our own.
+
+335
+00:23:05,959 --> 00:23:11,880
+We teach the methodology of customer development, and it really is leveraging the power of qualitative
+
+336
+00:23:11,880 --> 00:23:17,680
+kind of conversational interview-based insight gathering.
+
+337
+00:23:17,680 --> 00:23:21,000
+And so I can assume that your team did that.
+
+338
+00:23:21,000 --> 00:23:24,640
+How you did that, we'll leave that for you, the playbook.
+
+339
+00:23:25,040 --> 00:23:29,599
+The video shows the overview, so study it close.
+
+340
+00:23:29,599 --> 00:23:33,319
+We'll read between the lines.
+
+341
+00:23:33,319 --> 00:23:35,359
+But this has been fantastic.
+
+342
+00:23:35,359 --> 00:23:40,319
+Thank you so much, Gary, for your time, and I really appreciate you sharing your story
+
+343
+00:23:40,319 --> 00:23:41,319
+with us.
+
+344
+00:23:41,319 --> 00:23:47,079
+And congratulations on all the success with your various roles with this company and throughout
+
+345
+00:23:47,079 --> 00:23:48,079
+your career.
+
+346
+00:23:48,079 --> 00:23:49,079
+Yeah, thanks.
+
+347
+00:23:49,079 --> 00:23:50,079
+It's been a pleasure being here.
+
+348
+00:23:50,280 --> 00:23:55,280
+And I love sharing this stuff because it was fun, really.
+
+349
+00:23:55,280 --> 00:23:58,520
+It wasn't fun at the time, but when you turn back and look at it, it was actually kind
+
+350
+00:23:58,520 --> 00:23:59,520
+of fun.
+
+351
+00:23:59,520 --> 00:24:00,520
+So thanks for having me.
+
+352
+00:24:00,520 --> 00:24:01,520
+Awesome.
+
+353
+00:24:01,520 --> 00:24:02,520
+All right, give it up for Gary.
+
+354
+00:24:02,520 --> 00:24:03,520
+Thank you so much.
+
+355
+00:24:03,520 --> 00:24:04,520
+Thank you.
+
+356
+00:24:04,520 --> 00:24:04,520
+
+
+

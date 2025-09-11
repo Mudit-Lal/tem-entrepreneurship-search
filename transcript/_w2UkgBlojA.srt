@@ -1,0 +1,473 @@
+1
+00:00:00,000 --> 00:00:15,300
+Hey everyone, really excited to be here with you and my close friend and collaborator Michael
+
+2
+00:00:15,300 --> 00:00:16,820
+Houle is with me today.
+
+3
+00:00:16,820 --> 00:00:21,480
+We just wanted to take a moment and tell you a little bit about what we have cooking in
+
+4
+00:00:21,480 --> 00:00:24,559
+the fun world of entrepreneurship and innovation.
+
+5
+00:00:24,559 --> 00:00:30,559
+My name is Dr. Brent Siebold, I've been at ASU for over, well coming up on two decades
+
+6
+00:00:30,559 --> 00:00:31,559
+now.
+
+7
+00:00:31,559 --> 00:00:35,599
+And for the last decade I've been working specifically with folks like Michael Houle
+
+8
+00:00:35,599 --> 00:00:39,439
+here in the realm of entrepreneurship and innovation.
+
+9
+00:00:39,439 --> 00:00:44,680
+And specifically, currently I'm the Director of Entrepreneurship and Innovation at the
+
+10
+00:00:44,680 --> 00:00:47,040
+Ira A. Fulton Schools of Engineering.
+
+11
+00:00:47,040 --> 00:00:52,400
+I'm also the interim director of a brand new master's program where we've got amazing people
+
+12
+00:00:53,040 --> 00:01:00,520
+like Michael, specifically Tom Prescott, blowing wind in our sails to help evangelize the importance
+
+13
+00:01:00,520 --> 00:01:05,839
+of adopting an entrepreneurial mindset as an engineer or really whatever our students'
+
+14
+00:01:05,839 --> 00:01:08,199
+majors might be.
+
+15
+00:01:08,199 --> 00:01:11,980
+It's all about getting folks excited about making the world a better place.
+
+16
+00:01:11,980 --> 00:01:17,959
+So I'm very fortunate to teach in the classroom and then run programs with the support of
+
+17
+00:01:17,959 --> 00:01:24,559
+the Houle-Curry Law Firm and a lot of other supporters we've engaged over the years to
+
+18
+00:01:24,559 --> 00:01:30,800
+really broaden the scope and the impact of what we're doing both inside the classroom
+
+19
+00:01:30,800 --> 00:01:32,839
+and outside the classroom.
+
+20
+00:01:32,839 --> 00:01:38,160
+So Michael, thanks so much for your support and I'm really excited to kind of go down
+
+21
+00:01:38,160 --> 00:01:42,379
+memory lane, talk about some of the stuff we've already done over the last decade.
+
+22
+00:01:42,379 --> 00:01:45,519
+And you've been at this longer than I have.
+
+23
+00:01:45,519 --> 00:01:51,320
+We're kind of marking a new phase in our work together with the Houle-Curry Law group.
+
+24
+00:01:51,320 --> 00:01:55,519
+I'm sorry, the Houle-Curry Law Professor of Entrepreneurship here at ASU.
+
+25
+00:01:55,519 --> 00:01:56,519
+So I'm honored.
+
+26
+00:01:56,519 --> 00:01:57,519
+All right.
+
+27
+00:01:57,519 --> 00:02:01,480
+Well, let me just tell you a little bit about my background here.
+
+28
+00:02:01,480 --> 00:02:09,779
+I am the principal founding partner of a law firm that has been supporting ASU for quite
+
+29
+00:02:09,779 --> 00:02:11,839
+a long time.
+
+30
+00:02:11,839 --> 00:02:18,800
+We have, and me personally, have worked with entrepreneurs and investors for over 30 years.
+
+31
+00:02:18,800 --> 00:02:25,160
+And in that time period, I've had a lot of opportunities to work with entrepreneurs at
+
+32
+00:02:25,160 --> 00:02:27,960
+the very early stages.
+
+33
+00:02:27,960 --> 00:02:32,800
+And some number of those go on to do some pretty incredible things.
+
+34
+00:02:32,800 --> 00:02:39,259
+So that's part of the reason why we get excited about, you know, coming alongside Brent and
+
+35
+00:02:39,259 --> 00:02:45,979
+supporting students who have the entrepreneur gene in them and are willing to take advantage
+
+36
+00:02:45,979 --> 00:02:50,059
+of what America has to offer and launch a company.
+
+37
+00:02:50,059 --> 00:02:59,500
+So ASU grad, I've been, three children, all my kids graduated from ASU.
+
+38
+00:02:59,500 --> 00:03:05,419
+And in terms of our involvement with the entrepreneurial efforts at ASU, going way back, Brent and
+
+39
+00:03:05,419 --> 00:03:09,940
+I were just kind of trying to think back when we met.
+
+40
+00:03:09,940 --> 00:03:14,740
+And I got involved a couple years before that, actually.
+
+41
+00:03:14,740 --> 00:03:21,460
+In the early days when President Crow came to ASU, I actually represented ASU in the
+
+42
+00:03:21,460 --> 00:03:28,660
+creation of a lot of things that was Arizona Technology Enterprises, became Skysong Innovations.
+
+43
+00:03:28,660 --> 00:03:33,779
+And through that, started becoming aware of, you know, a lot of the commercialization and
+
+44
+00:03:33,779 --> 00:03:37,860
+the entrepreneurship efforts of ASU.
+
+45
+00:03:37,860 --> 00:03:43,720
+And a big part of what we do is, because we work with so many entrepreneurs, is around
+
+46
+00:03:43,720 --> 00:03:45,899
+capital formation.
+
+47
+00:03:45,899 --> 00:03:49,940
+And I spend probably about half of my time with investors.
+
+48
+00:03:49,940 --> 00:03:54,100
+And some of them are institutional types, venture capitalists and things.
+
+49
+00:03:54,100 --> 00:04:01,300
+And they have, you know, they kind of look at things from a metric standpoint.
+
+50
+00:04:01,300 --> 00:04:06,660
+So it's kind of fun for me to come alongside young entrepreneurs that have kind of a dream
+
+51
+00:04:06,660 --> 00:04:07,660
+and a vision.
+
+52
+00:04:07,660 --> 00:04:10,220
+And, you know, you never know what's going to happen.
+
+53
+00:04:10,220 --> 00:04:13,460
+And the only thing you know is things are going to shift.
+
+54
+00:04:13,460 --> 00:04:16,059
+Things are going to pivot, right?
+
+55
+00:04:16,059 --> 00:04:22,940
+So over the years, as part of what we do, I really like coming alongside at the grassroots
+
+56
+00:04:22,940 --> 00:04:24,299
+level.
+
+57
+00:04:24,299 --> 00:04:33,279
+And because that allows you to see how far people have gone from where they started.
+
+58
+00:04:33,279 --> 00:04:38,260
+And so we'll be able to share a few anecdotal stories about that.
+
+59
+00:04:38,260 --> 00:04:47,660
+But the way I got involved early on was helping put up some prize money to create some competitions
+
+60
+00:04:47,660 --> 00:04:49,459
+for entrepreneurs.
+
+61
+00:04:49,459 --> 00:04:57,299
+And that evolved from within ASU to ASU U of A competitions to statewide with all the
+
+62
+00:04:57,299 --> 00:04:58,700
+schools.
+
+63
+00:04:58,700 --> 00:05:03,700
+And as that progressed, I was able to recruit a few other sponsors to come along board and
+
+64
+00:05:03,700 --> 00:05:06,739
+increase the prize money, make it funner.
+
+65
+00:05:06,739 --> 00:05:08,100
+And things just evolved from there.
+
+66
+00:05:08,100 --> 00:05:10,619
+So hopefully we'll get a chance to talk about a lot of that stuff.
+
+67
+00:05:10,619 --> 00:05:17,739
+Yeah, it's been quite a journey looking back on all the fun we've had, certainly.
+
+68
+00:05:17,739 --> 00:05:23,739
+I want to go back and touch on your genesis as it relates to the work in entrepreneurship
+
+69
+00:05:23,739 --> 00:05:24,940
+and innovation.
+
+70
+00:05:24,940 --> 00:05:30,700
+I want to clarify for the audience, we get this question quite a bit, you know, related
+
+71
+00:05:30,700 --> 00:05:35,260
+to technology transfer, tech spin out.
+
+72
+00:05:35,260 --> 00:05:42,299
+So that was your initial foray into helping primarily faculty inventors take their invention
+
+73
+00:05:42,299 --> 00:05:47,519
+and then form a company around that invention and then bring that to market.
+
+74
+00:05:47,519 --> 00:05:52,480
+And so when you hear about innovation at ASU and specifically the number of startups
+
+75
+00:05:52,480 --> 00:06:00,679
+that ASU spins out, it's really focused on our amazing faculty that are creating new
+
+76
+00:06:00,679 --> 00:06:06,040
+value in their laboratories and then leaning on the expertise of folks like Michael and
+
+77
+00:06:06,040 --> 00:06:09,799
+others to help them bring that stuff to market.
+
+78
+00:06:09,799 --> 00:06:10,799
+And I want to make it clear.
+
+79
+00:06:10,799 --> 00:06:15,559
+And as you know, that's very different than our student innovators who are kind of coming
+
+80
+00:06:15,559 --> 00:06:21,679
+up with solutions on their own, in their apartments or in their residence halls or
+
+81
+00:06:21,679 --> 00:06:23,519
+in the classrooms.
+
+82
+00:06:23,519 --> 00:06:28,839
+And a lot of times the work that those students do at the very early stage, at the grassroots
+
+83
+00:06:28,839 --> 00:06:32,799
+stage is very different than what happens.
+
+84
+00:06:32,799 --> 00:06:37,739
+And the cool thing about your background with ASU is, as you mentioned, you've been supporting
+
+85
+00:06:37,739 --> 00:06:42,760
+both of those populations for almost 20 years now.
+
+86
+00:06:42,760 --> 00:06:44,399
+30.
+
+87
+00:06:44,399 --> 00:06:52,399
+So what we'd like to do with this new professorship is, the way I see it, is let's pour gasoline
+
+88
+00:06:52,399 --> 00:06:58,820
+in both of those buckets, because to me, I play mostly in the student innovation realm
+
+89
+00:06:58,820 --> 00:07:02,880
+and student new venture development realm, both at the undergraduate and graduate level.
+
+90
+00:07:02,880 --> 00:07:10,959
+But man, there's no shortage of amazing faculty that when you have that unique value proposition
+
+91
+00:07:10,959 --> 00:07:16,239
+of that patented technology, and you're a big fan of tech, and the impact that tech
+
+92
+00:07:16,239 --> 00:07:23,920
+has in our economy and our society, I think that's where we're going to continue to innovate
+
+93
+00:07:23,920 --> 00:07:28,440
+in terms of programming for faculty, but also for the exciting students that we have coming
+
+94
+00:07:28,440 --> 00:07:29,440
+up.
+
+95
+00:07:29,440 --> 00:07:35,200
+Yeah, and it's kind of interesting how ASU has matured, you know, in terms of its entrepreneurship
+
+96
+00:07:35,200 --> 00:07:41,440
+efforts and supporting entrepreneurs get their companies launched, and using the facilities
+
+97
+00:07:41,440 --> 00:07:43,079
+and the resources of ASU.
+
+98
+00:07:43,079 --> 00:07:48,480
+So in the beginning, when I plugged in and started supporting things, it was largely,
+
+99
+00:07:48,480 --> 00:07:55,799
+you know, kind of undefined, a lot like, you know, undergrad, grad, faculty, business students,
+
+100
+00:07:55,799 --> 00:07:58,279
+you know, engineers.
+
+101
+00:07:58,279 --> 00:08:04,200
+And as things have matured and programs have developed, it, you know, it seemed like it
+
+102
+00:08:04,200 --> 00:08:09,720
+was best for us to kind of target and be a little more precise and specific, where
+
+103
+00:08:09,720 --> 00:08:14,559
+we could, you know, add value without, because there's so many good things going on, like,
+
+104
+00:08:14,559 --> 00:08:20,559
+you know, it just seems like the right thing to do to kind of focus our efforts a little
+
+105
+00:08:20,559 --> 00:08:21,559
+more.
+
+106
+00:08:21,559 --> 00:08:29,760
+And so in recent years, having had experience with Brent, and he's the one person that I
+
+107
+00:08:29,760 --> 00:08:33,400
+was thinking about that, man, you know, if we were going to support a program, I want
+
+108
+00:08:33,400 --> 00:08:34,799
+him running it.
+
+109
+00:08:34,799 --> 00:08:41,479
+So that's part of the reason why we kind of gravitated when Brent became involved with
+
+110
+00:08:41,479 --> 00:08:43,559
+the engineering school.
+
+111
+00:08:43,559 --> 00:08:48,159
+It's like, let's focus our efforts on engineering startups.
+
+112
+00:08:48,159 --> 00:08:53,760
+And so part of it was that, and then the other part is just a lot of the investors that we
+
+113
+00:08:53,760 --> 00:08:58,840
+deal with, in particular, like some of the venture funds and things that we have tried
+
+114
+00:08:58,840 --> 00:09:04,320
+to connect with ASU over the years, they seem to have more of an interest in engineering
+
+115
+00:09:04,320 --> 00:09:05,400
+startups.
+
+116
+00:09:05,400 --> 00:09:09,000
+So it's like, okay, let's kill two birds with one stone.
+
+117
+00:09:09,000 --> 00:09:15,960
+Let's, you know, see if we can add value alongside of Brent, and then also, you know, potentially
+
+118
+00:09:15,960 --> 00:09:20,880
+be able to provide access to capital for some of these entrepreneurs as they mature.
+
+

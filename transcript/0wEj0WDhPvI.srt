@@ -1,0 +1,3349 @@
+1
+00:00:00,000 --> 00:00:05,720
+Everyone, welcome to Make It Happen.
+
+2
+00:00:05,720 --> 00:00:06,920
+My name is Dr. Brent Seibold.
+
+3
+00:00:06,920 --> 00:00:14,280
+I lead this crazy series of amazing thought leaders coming in to share their thoughts
+
+4
+00:00:14,280 --> 00:00:20,160
+and tips and tricks and best practices related to how to make a difference in the world,
+
+5
+00:00:20,160 --> 00:00:27,080
+how to innovate, how to manage the messy process of changing the world for the better.
+
+6
+00:00:27,080 --> 00:00:28,959
+So if you're new, welcome.
+
+7
+00:00:28,959 --> 00:00:35,000
+If you're coming back, I've got to tell you, we've got a great dialogue scheduled for today.
+
+8
+00:00:35,000 --> 00:00:38,400
+My dear friend and colleague, Lindsey Beegley, is here.
+
+9
+00:00:38,400 --> 00:00:44,040
+She's the director of awesomeness at a brand new thing called Mirabella, which we'll probably
+
+10
+00:00:44,040 --> 00:00:45,599
+talk about in nauseam.
+
+11
+00:00:45,599 --> 00:00:48,279
+In fact, we have a couple of Mirabellians here today.
+
+12
+00:00:48,279 --> 00:00:54,080
+It's a breakthrough initiative that we have at Arizona State University, along with Shruti.
+
+13
+00:00:54,080 --> 00:00:56,320
+She is a co-founder of an amazing company.
+
+14
+00:00:56,320 --> 00:00:58,459
+She's going to tell you all about.
+
+15
+00:00:58,459 --> 00:01:04,239
+She also has 10 other jobs that she's probably going to reference throughout our dialogue.
+
+16
+00:01:04,239 --> 00:01:08,400
+So thank you both for joining us here today for Make It Happen.
+
+17
+00:01:08,400 --> 00:01:15,239
+Lindsey, do you want to kick us off and do a more professional job of introducing Shruti
+
+18
+00:01:15,239 --> 00:01:16,239
+for me?
+
+19
+00:01:16,239 --> 00:01:17,239
+Absolutely.
+
+20
+00:01:17,239 --> 00:01:18,239
+Well, thanks, everybody.
+
+21
+00:01:18,239 --> 00:01:27,559
+The idea for today's topic kind of started with a very small group of female entrepreneurs.
+
+22
+00:01:27,559 --> 00:01:34,599
+Shruti and I joined on a whim of a group of female entrepreneurs, all of us passionate
+
+23
+00:01:34,599 --> 00:01:43,440
+about this idea of how to connect generations, how to sort of how to create better services
+
+24
+00:01:43,440 --> 00:01:50,440
+and products for older adults, knowing that we are experiencing a longevity boom in our
+
+25
+00:01:50,440 --> 00:01:51,440
+world right now.
+
+26
+00:01:51,440 --> 00:01:53,559
+People are living longer and healthier lives.
+
+27
+00:01:53,559 --> 00:01:57,120
+And what does that mean for absolutely every industry?
+
+28
+00:01:57,120 --> 00:02:02,919
+And so Shruti and I, and this group of women would kind of nerd out every once in a while
+
+29
+00:02:02,919 --> 00:02:05,360
+about these things and talk.
+
+30
+00:02:05,360 --> 00:02:12,199
+And when we learned about this platform for the Brent hosts, we thought, hey, I wonder
+
+31
+00:02:12,360 --> 00:02:18,000
+if these innovators, these students who are thinking entrepreneurially know about what's
+
+32
+00:02:18,000 --> 00:02:22,160
+happening in terms of lifespan, in terms of longevity, and what does that mean for their
+
+33
+00:02:22,160 --> 00:02:23,160
+discipline?
+
+34
+00:02:23,160 --> 00:02:28,199
+What does that mean for the industries that they're entering into or are already in?
+
+35
+00:02:28,199 --> 00:02:30,240
+So my name is Lindsey Beegley.
+
+36
+00:02:30,240 --> 00:02:35,960
+I'm the director of lifelong university engagement for Mirabella at ASU, which is a new 20-story
+
+37
+00:02:35,960 --> 00:02:38,520
+retirement community that's going up.
+
+38
+00:02:38,520 --> 00:02:42,919
+It's going to be completed here in just a couple months on Millen University on the
+
+39
+00:02:42,919 --> 00:02:45,160
+Tempe campus.
+
+40
+00:02:45,160 --> 00:02:51,399
+And my role is really to plug all 400 residents who are living there into campus life and
+
+41
+00:02:51,399 --> 00:02:55,600
+to not only help them find opportunities to learn however and whatever it is they want
+
+42
+00:02:55,600 --> 00:03:02,960
+to learn, but connect them meaningfully throughout the ASU ecosystem so that we're essentially
+
+43
+00:03:02,960 --> 00:03:08,039
+transforming what retirement looks like instead of instead of retirement communities being
+
+44
+00:03:08,559 --> 00:03:12,039
+often isolated communities, miles and miles outside of urban centers.
+
+45
+00:03:12,039 --> 00:03:17,960
+What does it mean when we put a retirement community right in the center of campus, essentially?
+
+46
+00:03:17,960 --> 00:03:25,000
+And how can we leverage the interesting and incredible knowledge that retirees have to
+
+47
+00:03:25,000 --> 00:03:27,639
+support student learning and to support student success?
+
+48
+00:03:27,639 --> 00:03:30,479
+So that's kind of the premise of Mirabella, and that's my role.
+
+49
+00:03:30,479 --> 00:03:36,399
+I'll let Sheree introduce herself and what Televeda is, and then we'll kind of start
+
+50
+00:03:36,399 --> 00:03:40,960
+off with some level setting about what we mean by the longevity boom and the longevity
+
+51
+00:03:40,960 --> 00:03:44,160
+economy and start a discussion from there.
+
+52
+00:03:44,160 --> 00:03:49,919
+Sheree, would you mind introducing yourself beyond my best female entrepreneur gal?
+
+53
+00:03:49,919 --> 00:03:51,320
+Thanks, Lindsay.
+
+54
+00:03:51,320 --> 00:03:54,839
+That's very sweet of you.
+
+55
+00:03:54,839 --> 00:03:57,679
+Thank you, everybody, for being here, for taking the time.
+
+56
+00:03:57,679 --> 00:04:02,839
+I think you took the first step of initiative by actually being here, by getting here.
+
+57
+00:04:03,080 --> 00:04:06,600
+I think the real rock star today is Lindsay.
+
+58
+00:04:06,600 --> 00:04:13,720
+She has a lot, a lot of fun initiatives that she's thinking about for Mirabella.
+
+59
+00:04:13,720 --> 00:04:17,559
+So if you get the time and she has the time, I would really encourage you all to sit down
+
+60
+00:04:17,559 --> 00:04:23,160
+with her, grab a cup of coffee and hear how she's really innovating in the aging space,
+
+61
+00:04:23,160 --> 00:04:25,399
+amongst the other things that she has going on.
+
+62
+00:04:25,399 --> 00:04:27,920
+And I will let Lindsay talk about that.
+
+63
+00:04:27,920 --> 00:04:30,079
+But my name is Shruti Guradanty.
+
+64
+00:04:30,079 --> 00:04:34,359
+I am the CEO co-founder of Televeda.
+
+65
+00:04:34,359 --> 00:04:38,000
+We are a, I have all my branding here.
+
+66
+00:04:38,000 --> 00:04:46,160
+So we are a Phoenix based startup and senior living communities, municipalities, nonprofits
+
+67
+00:04:46,160 --> 00:04:53,559
+that service a vulnerable population turn to us when they're striving to deliver virtual
+
+68
+00:04:53,679 --> 00:04:59,880
+programs and engage their users socially, but they're frustrated with the amount of
+
+69
+00:04:59,880 --> 00:05:07,920
+time, energy and manpower and expertise it takes to create an ecosystem for the delivery
+
+70
+00:05:07,920 --> 00:05:10,760
+of virtual programming and virtual socialization.
+
+71
+00:05:10,760 --> 00:05:15,679
+So that's where we sort of step in and help create efficiencies for these organizations
+
+72
+00:05:15,679 --> 00:05:22,200
+and also help keep older adults, kids with special needs or adults with special needs
+
+73
+00:05:22,239 --> 00:05:27,040
+socially engaged and active by bringing the community experience really to them where
+
+74
+00:05:27,040 --> 00:05:28,040
+they are.
+
+75
+00:05:29,320 --> 00:05:34,160
+So that's a quick overview of me and Televeda.
+
+76
+00:05:35,000 --> 00:05:36,000
+Awesome.
+
+77
+00:05:36,600 --> 00:05:39,160
+We'll connect all the dots here in just a moment.
+
+78
+00:05:39,679 --> 00:05:42,799
+To start, I'm going to share my screen with you.
+
+79
+00:05:44,640 --> 00:05:50,959
+Just one slide to kind of level set what we're talking about when we're talking about older
+
+80
+00:05:50,959 --> 00:05:52,359
+adults and we're talking about aging.
+
+81
+00:05:52,359 --> 00:05:59,320
+I think some of us and this is because our culture has made it so we think about older
+
+82
+00:05:59,320 --> 00:06:05,559
+adults living in kind of isolated ways and that once you retire, you sort of go to the
+
+83
+00:06:05,559 --> 00:06:13,079
+one of these communities and you're not necessarily connected into into the rest of
+
+84
+00:06:13,079 --> 00:06:14,679
+society in some ways.
+
+85
+00:06:14,679 --> 00:06:16,920
+And that is sort of crazy.
+
+86
+00:06:16,920 --> 00:06:22,959
+But let's talk about just aging in general, what's happening in in the world and in the
+
+87
+00:06:22,959 --> 00:06:24,079
+United States specifically.
+
+88
+00:06:24,079 --> 00:06:28,399
+There are 10,000 people who will turn 65 each day until 2030.
+
+89
+00:06:28,399 --> 00:06:30,920
+And this is this is the baby boom generation.
+
+90
+00:06:30,920 --> 00:06:35,399
+This is these are folks who are born between 1946 and 1964.
+
+91
+00:06:35,399 --> 00:06:40,959
+It's about 77 million people in the United States, which is about a third, 20 percent
+
+92
+00:06:40,959 --> 00:06:42,640
+to 30 percent of our population.
+
+93
+00:06:43,079 --> 00:06:50,799
+And in Western European countries and in Asian countries, this is more like 40 percent.
+
+94
+00:06:51,279 --> 00:06:55,959
+So it has come to the attention of the UN as a priority area.
+
+95
+00:06:55,959 --> 00:07:00,279
+It's a significant portion of our population is getting older.
+
+96
+00:07:00,279 --> 00:07:06,559
+And so that is because we have better health, better health care, better nutrition, better
+
+97
+00:07:06,559 --> 00:07:07,640
+medicine. Right.
+
+98
+00:07:07,880 --> 00:07:10,559
+All of these things are expanding our lifespans.
+
+99
+00:07:11,279 --> 00:07:16,320
+And so over the next decade, the average life expectancy of children born in high income
+
+100
+00:07:16,320 --> 00:07:18,079
+countries is going to be 100 years.
+
+101
+00:07:19,000 --> 00:07:21,399
+And right now it's around 87 or so.
+
+102
+00:07:21,839 --> 00:07:25,440
+And so we're going to see significant gains in life expectancy.
+
+103
+00:07:25,440 --> 00:07:29,040
+It's just going to be we're going to see this trend exponentially.
+
+104
+00:07:29,839 --> 00:07:35,720
+And so the first time so we so we have a lot of people who are in this category and we
+
+105
+00:07:35,720 --> 00:07:37,839
+also have people living longer lives.
+
+106
+00:07:37,839 --> 00:07:40,200
+So what does that mean? That means the first time in our nation's history.
+
+107
+00:07:41,160 --> 00:07:43,200
+We have our demography is top heavy.
+
+108
+00:07:43,239 --> 00:07:48,640
+Right. We have more people over the age of 65 than under 18, which makes sense.
+
+109
+00:07:48,640 --> 00:07:52,760
+Right. There's more years between 60 and 100 than there are between zero and 18.
+
+110
+00:07:54,320 --> 00:08:00,279
+And that top heavy demography is really what is kind of disrupting a lot of markets.
+
+111
+00:08:00,279 --> 00:08:03,320
+It means that industries are having to think about.
+
+112
+00:08:04,399 --> 00:08:06,480
+What do older consumers want?
+
+113
+00:08:07,040 --> 00:08:08,440
+What do these people need?
+
+114
+00:08:08,959 --> 00:08:13,279
+You know, what do we need to change in terms of education, higher education?
+
+115
+00:08:13,279 --> 00:08:15,200
+What do we need to change in terms of health care?
+
+116
+00:08:15,239 --> 00:08:20,760
+What do we need to change in terms of just absolutely every industry is trying to
+
+117
+00:08:20,760 --> 00:08:23,760
+figure out how do we adapt to what's going on?
+
+118
+00:08:24,600 --> 00:08:29,720
+So another sort of data point that's interesting is that because this is such a
+
+119
+00:08:29,720 --> 00:08:36,599
+large portion of our population, the spending of over of the 50 plus age group in the
+
+120
+00:08:36,599 --> 00:08:41,159
+US combined with downstream effects accounts for nearly eight trillion dollars worth of
+
+121
+00:08:41,159 --> 00:08:46,400
+economic activity. And that was in 2015, which was nearly half of the year's gross
+
+122
+00:08:46,400 --> 00:08:51,960
+domestic products. And by 2030, that same population will account for half of all
+
+123
+00:08:51,960 --> 00:08:54,000
+domestic consumer spending growth.
+
+124
+00:08:55,039 --> 00:09:01,960
+So it's a huge part of our economy and it's one market segment that most industries
+
+125
+00:09:01,960 --> 00:09:03,159
+really don't understand.
+
+126
+00:09:03,159 --> 00:09:06,200
+And part of that is because we've never seen this life stage before.
+
+127
+00:09:06,200 --> 00:09:11,880
+Right. We've never seen people live healthy, active lives post career, post retirement.
+
+128
+00:09:13,200 --> 00:09:18,239
+And so what we tend to do is kind of project old notions of what retirement looks like.
+
+129
+00:09:19,320 --> 00:09:24,280
+You know, when Social Security was implemented in 1935, people were living to 63.
+
+130
+00:09:24,760 --> 00:09:28,479
+So you'd retire and then you wouldn't have much of a life after that.
+
+131
+00:09:28,880 --> 00:09:32,919
+But because people are healthy and because people are active, they're saying, I'm not
+
+132
+00:09:32,919 --> 00:09:37,400
+ready to, you know, just golf and nap for, you know, for 30 years.
+
+133
+00:09:37,400 --> 00:09:38,679
+I want to be involved.
+
+134
+00:09:38,679 --> 00:09:41,000
+I want to do you know, I want to stay active.
+
+135
+00:09:41,000 --> 00:09:43,599
+I want to be around younger generations.
+
+136
+00:09:43,599 --> 00:09:45,280
+I want to make meaningful impact.
+
+137
+00:09:45,280 --> 00:09:49,400
+So there the demands are different than they were even just 30 years ago.
+
+138
+00:09:50,359 --> 00:09:53,880
+And then finally, because it's such a big part of our population, it's going to have
+
+139
+00:09:53,880 --> 00:09:57,000
+enormous implications for our government spending.
+
+140
+00:09:57,719 --> 00:10:03,960
+By 2029, two thirds of mandatory non-defense federal spending will go towards older
+
+141
+00:10:03,960 --> 00:10:06,119
+adults. And that makes a lot of sense.
+
+142
+00:10:06,119 --> 00:10:08,559
+Right. It's a it's a big portion of our population.
+
+143
+00:10:08,559 --> 00:10:14,799
+So I'll pose the question to both Brent and Shruti, when you see these numbers, what
+
+144
+00:10:14,799 --> 00:10:19,400
+does that mean for your work as educators, as entrepreneurs?
+
+145
+00:10:19,880 --> 00:10:21,599
+What what do you see in those numbers?
+
+146
+00:10:21,599 --> 00:10:22,679
+What's the opportunity?
+
+147
+00:10:23,200 --> 00:10:27,799
+And I'll I'll end by saying most people characterize this as the silver tsunami.
+
+148
+00:10:27,799 --> 00:10:32,640
+Right. This is the huge, unpredictable thing that we have to solve.
+
+149
+00:10:32,640 --> 00:10:38,080
+But I would say everybody on this call considers this a wonderful opportunity that we
+
+150
+00:10:38,080 --> 00:10:43,760
+regard people as older adults as an incredibly untapped resource that we just haven't
+
+151
+00:10:43,760 --> 00:10:47,679
+figured out how to how to connect and how to tap into.
+
+152
+00:10:47,719 --> 00:10:51,719
+So with that, Brent, do you want to share your reaction to these numbers?
+
+153
+00:10:53,679 --> 00:10:58,640
+Sure. Although I do know that Shruti is very busy today.
+
+154
+00:10:58,640 --> 00:11:03,080
+So I'd actually like to defer to Shruti if she wouldn't mind kicking us off with this
+
+155
+00:11:03,080 --> 00:11:06,280
+discussion. And yeah, I'd of course love to chime in as well.
+
+156
+00:11:06,280 --> 00:11:07,080
+So thanks, Lindsey.
+
+157
+00:11:07,559 --> 00:11:12,719
+Yeah. Shruti, how did these numbers inspire what you do or how did they inspire what you
+
+158
+00:11:12,719 --> 00:11:15,840
+started? Thanks, Brent.
+
+159
+00:11:16,840 --> 00:11:23,960
+I think what's really interesting to see is that we hadn't caught this or we hadn't
+
+160
+00:11:23,960 --> 00:11:28,080
+seen this trend early on or we didn't recognize this trend early on.
+
+161
+00:11:28,400 --> 00:11:33,799
+And so I think what's really critical to look at, and I can talk about it from a
+
+162
+00:11:33,799 --> 00:11:39,919
+technology perspective, none of or maybe none, but a majority of the technology that
+
+163
+00:11:39,919 --> 00:11:43,919
+is built today has not been built for an for this audience.
+
+164
+00:11:44,400 --> 00:11:50,960
+It's been built for the generation that loves TikTok or Instagram, like the quick
+
+165
+00:11:50,960 --> 00:11:54,559
+instant, you know, or people who have dexterity.
+
+166
+00:11:54,559 --> 00:11:57,119
+They're quick on their phones and they know how to type.
+
+167
+00:11:57,440 --> 00:12:03,880
+So I think there is so much when it comes to technology to see how can we create, you
+
+168
+00:12:03,880 --> 00:12:09,400
+know, new products and new services that are actually going to be built for this
+
+169
+00:12:09,400 --> 00:12:12,159
+demographic and then that can be used by this demographic.
+
+170
+00:12:12,159 --> 00:12:16,799
+I mean, this this demographic has a tremendous spending power, but none of the
+
+171
+00:12:16,799 --> 00:12:20,000
+products that are being built today are being built, keeping them in mind.
+
+172
+00:12:20,000 --> 00:12:25,799
+So something to think about is, OK, you know, what am I what am I thinking of in terms
+
+173
+00:12:25,799 --> 00:12:31,159
+of a product that will be used by, you know, a population that really needs that
+
+174
+00:12:31,159 --> 00:12:32,960
+really needs a service at this point in time?
+
+175
+00:12:32,960 --> 00:12:37,760
+But I also would say be cautious about, yes, we start looking at the 50 plus
+
+176
+00:12:38,640 --> 00:12:44,200
+demographic, but within that 50 plus, there are so many sub demographics.
+
+177
+00:12:44,479 --> 00:12:50,320
+So be very careful about what product you are creating for which demographic.
+
+178
+00:12:50,320 --> 00:12:56,239
+And the example for that would be think about think about when you create like a
+
+179
+00:12:56,239 --> 00:13:02,080
+Peloton, right, like a Peloton is an amazing product can be used by individuals
+
+180
+00:13:02,080 --> 00:13:06,400
+who are 50 plus, but it cannot be used by an individual in their in their 90s.
+
+181
+00:13:06,559 --> 00:13:10,440
+So be very thoughtful about, yes, there's a silver tsunami coming, but am I creating a
+
+182
+00:13:10,440 --> 00:13:14,599
+product for a particular segment or is it for everybody?
+
+183
+00:13:14,599 --> 00:13:19,679
+So just be thoughtful of that, because the one thing that I notice a lot of times, you
+
+184
+00:13:19,679 --> 00:13:23,280
+know, when you're just starting out a business or a company or an idea is people
+
+185
+00:13:23,280 --> 00:13:27,479
+look at that. Oh, my God, 10,000 people are turning 65 every single day.
+
+186
+00:13:27,679 --> 00:13:31,479
+That just means I'm going to create like all of these really cool products that
+
+187
+00:13:31,479 --> 00:13:33,359
+people need for this demographic.
+
+188
+00:13:33,400 --> 00:13:38,520
+But it's like it's so niche within that that you've got to be got to be careful and
+
+189
+00:13:38,520 --> 00:13:43,760
+mindful about that. But I definitely think that there's not enough being done.
+
+190
+00:13:43,799 --> 00:13:48,119
+And think about the number of people who are going to need housing, who are going to
+
+191
+00:13:48,119 --> 00:13:53,239
+need health care, who are going to need wellness, who are going to need grocery
+
+192
+00:13:53,239 --> 00:14:01,200
+shopping. There is so much to be done within these individual silos that you can
+
+193
+00:14:01,200 --> 00:14:05,760
+literally pick. I know, Lindsay, you're working on housing and that's a great market
+
+194
+00:14:05,760 --> 00:14:10,400
+to think about. Within housing, I think one of the good opportunities for people to
+
+195
+00:14:10,400 --> 00:14:17,760
+think about is how do you help people age longer at home or, excuse me, within, you
+
+196
+00:14:17,760 --> 00:14:19,440
+know, a place where they feel comfortable?
+
+197
+00:14:19,440 --> 00:14:24,119
+So what are those equipments that we can create to make it, you know, nice and
+
+198
+00:14:24,119 --> 00:14:27,239
+friendly for them to age in the in the quarters that they like?
+
+199
+00:14:27,239 --> 00:14:28,919
+It could be a senior living community.
+
+200
+00:14:28,919 --> 00:14:30,359
+It could be, you know, their home.
+
+201
+00:14:30,400 --> 00:14:31,679
+It could be their daughter's home.
+
+202
+00:14:31,679 --> 00:14:38,320
+So I think, yes, this is a tremendous opportunity and especially from a technology
+
+203
+00:14:38,320 --> 00:14:43,039
+standpoint. But you have to be very cautious about what is that what is that niche that
+
+204
+00:14:43,039 --> 00:14:49,280
+you're picking? And within that niche, make sure that you find a pair for yourself.
+
+205
+00:14:49,280 --> 00:14:54,960
+So this is sort of the cynic in me, but my experience has been that with this
+
+206
+00:14:54,960 --> 00:14:59,280
+demographic, you have to be very careful about who's going to pay for the product that
+
+207
+00:14:59,280 --> 00:15:05,039
+you're creating, because many times we think, oh, yeah, you know, my eighty five
+
+208
+00:15:05,039 --> 00:15:09,679
+year old grandma would be totally fine about, you know, using Uber or something like
+
+209
+00:15:09,679 --> 00:15:12,280
+that. But that's not the case.
+
+210
+00:15:12,280 --> 00:15:17,239
+You know, you will start to see that, you know, they have limited resources and they
+
+211
+00:15:17,239 --> 00:15:19,039
+have a limited budget that they live on.
+
+212
+00:15:19,039 --> 00:15:24,000
+So when you before you create that product, be careful of figuring out who that pair
+
+213
+00:15:24,000 --> 00:15:26,200
+is. Is it an insurance company?
+
+214
+00:15:26,200 --> 00:15:27,840
+Is it the adult child?
+
+215
+00:15:27,840 --> 00:15:29,200
+Is it the adult themselves?
+
+216
+00:15:29,200 --> 00:15:30,719
+Is it a senior living community?
+
+217
+00:15:30,719 --> 00:15:33,880
+There are so many sort of variations within that.
+
+218
+00:15:33,880 --> 00:15:38,919
+So, again, be very mindful of thinking about before you start creating a product, who's
+
+219
+00:15:38,919 --> 00:15:41,239
+going to pay for it and if someone's going to pay for it.
+
+220
+00:15:42,000 --> 00:15:43,719
+Those are my two cents.
+
+221
+00:15:44,440 --> 00:15:49,559
+It's worth noting that you'll see oftentimes, you know, 65 and above and just as Shruti
+
+222
+00:15:49,559 --> 00:15:56,640
+says, 65 to 85, 85 to 90, like these are completely different life experiences,
+
+223
+00:15:56,640 --> 00:15:58,479
+lifetime, you know, life moments.
+
+224
+00:15:58,799 --> 00:16:04,880
+And we don't culturally necessarily have like milestones to say, you know, the stage
+
+225
+00:16:04,880 --> 00:16:09,760
+right after retirement looks like this, the stage 10 years after retirement looks like
+
+226
+00:16:09,760 --> 00:16:13,119
+that. We have that in our minds for the first 50 years.
+
+227
+00:16:13,119 --> 00:16:17,719
+Right. We know, OK, there's, you know, childhood and then there's high school and
+
+228
+00:16:17,719 --> 00:16:21,840
+then there's college. And then we sort of think 20 to 40 is like working years, raising
+
+229
+00:16:21,840 --> 00:16:22,840
+family years.
+
+230
+00:16:23,239 --> 00:16:27,159
+And we don't really necessarily have a cultural conceptualization of what what are
+
+231
+00:16:27,159 --> 00:16:33,760
+milestones or what are experiences post career that will define the needs and desires
+
+232
+00:16:33,760 --> 00:16:35,479
+of of an older adult.
+
+233
+00:16:35,479 --> 00:16:37,760
+And so part of that is because we don't measure it.
+
+234
+00:16:37,799 --> 00:16:40,799
+You know, the census asks, are you 65 and older?
+
+235
+00:16:41,159 --> 00:16:42,679
+They don't ask anything beyond that.
+
+236
+00:16:42,679 --> 00:16:46,799
+So we don't have a lot of times you'll see it just as Shruti said, it's just the
+
+237
+00:16:46,799 --> 00:16:51,239
+second half of life is like lumped together as if it's not differentiated.
+
+238
+00:16:52,400 --> 00:16:58,640
+Totally. And I think what we're seeing with as as life expectancy is increasing, more
+
+239
+00:16:58,640 --> 00:17:00,479
+and more people want to work longer.
+
+240
+00:17:00,640 --> 00:17:05,319
+They want to work. But my father, he's in his early 60s and the guy is busier than
+
+241
+00:17:05,319 --> 00:17:06,959
+he's ever been post retirement.
+
+242
+00:17:07,959 --> 00:17:09,199
+It's ridiculous.
+
+243
+00:17:09,199 --> 00:17:13,680
+And but what's interesting is that more and more people are staying longer in the
+
+244
+00:17:13,680 --> 00:17:19,160
+workforce. So you need more products for that workforce, you know, sort of demographic.
+
+245
+00:17:19,800 --> 00:17:25,280
+There are also that also means that more people are aging in their home for a longer
+
+246
+00:17:25,280 --> 00:17:30,839
+period of time and they're going at a later stage to senior living communities, which
+
+247
+00:17:30,839 --> 00:17:36,479
+also is like a significant opportunity, because I think when you think about adults
+
+248
+00:17:36,479 --> 00:17:43,880
+who need care, that is a market that is inevitable, like you will need care.
+
+249
+00:17:43,880 --> 00:17:45,560
+It's not something that's a choice.
+
+250
+00:17:45,560 --> 00:17:46,719
+It's not an option.
+
+251
+00:17:46,719 --> 00:17:49,800
+You have to you have to have that need that you need.
+
+252
+00:17:50,160 --> 00:17:57,560
+So it's very interesting that and it's very critical that you really understand which
+
+253
+00:17:57,560 --> 00:18:01,319
+segment you really want to focus on and you really want to help.
+
+254
+00:18:01,319 --> 00:18:05,400
+Because I feel like today there's not very much difference between someone who's 65
+
+255
+00:18:05,400 --> 00:18:06,439
+and who's 55.
+
+256
+00:18:06,800 --> 00:18:08,239
+They're there.
+
+257
+00:18:08,479 --> 00:18:10,079
+They need the same resources.
+
+258
+00:18:10,079 --> 00:18:11,199
+They need the same products.
+
+259
+00:18:11,199 --> 00:18:13,479
+So, again, just be mindful of that.
+
+260
+00:18:13,640 --> 00:18:14,319
+Mm hmm.
+
+261
+00:18:15,640 --> 00:18:18,920
+Lindsey, if I may, I just want to thank Shruti.
+
+262
+00:18:19,359 --> 00:18:25,839
+I couldn't have scripted your response any better, specifically that those last couple
+
+263
+00:18:25,839 --> 00:18:31,479
+of sentences you shared just now and then about two or three minutes ago.
+
+264
+00:18:32,040 --> 00:18:38,000
+Many of the folks that have joined us here today and those that might be enrolled in
+
+265
+00:18:38,000 --> 00:18:42,400
+in some of the classes that I teach, this is exactly what we're talking about.
+
+266
+00:18:42,400 --> 00:18:49,760
+We're talking about very specific customer archetype, personas, sketches, descriptions
+
+267
+00:18:50,280 --> 00:18:53,959
+as a means of identifying who these people actually are.
+
+268
+00:18:53,959 --> 00:18:59,079
+And to Lindsey's point, what are the very unique scenarios that they're experiencing
+
+269
+00:18:59,640 --> 00:19:02,079
+post-retirement or in early retirement?
+
+270
+00:19:02,719 --> 00:19:08,119
+And how do we work backwards as innovators from those very specific people in those very
+
+271
+00:19:08,119 --> 00:19:12,119
+specific contexts to add value to their lives?
+
+272
+00:19:12,119 --> 00:19:14,239
+So, Shruti, you nailed it.
+
+273
+00:19:14,239 --> 00:19:21,000
+And Lindsey, you know, recognizing that this is an uncharted environment that is not yet
+
+274
+00:19:21,000 --> 00:19:23,800
+segmented the way that it needs to.
+
+275
+00:19:24,439 --> 00:19:30,359
+For all of us here that aspire to be innovators, to add value to people's lives, what
+
+276
+00:19:30,359 --> 00:19:34,959
+you're hearing from both Lindsey and from Shruti should be basically this massive
+
+277
+00:19:34,959 --> 00:19:40,640
+invitation. Nobody else is, well, I shouldn't say nobody, but very few people from our
+
+278
+00:19:40,640 --> 00:19:47,359
+perspectives are spending the time to really add value in this domain.
+
+279
+00:19:47,640 --> 00:19:54,280
+And, you know, I also while I have the microphone, if I may, we do have at least one of
+
+280
+00:19:54,280 --> 00:19:59,160
+these folks in the audience here today who are in this demographic.
+
+281
+00:19:59,680 --> 00:20:05,119
+But I come from a very unique perspective within ASU where for the past decade, I've
+
+282
+00:20:05,119 --> 00:20:11,599
+been working directly with semi-retired and fully retired senior level executives, serial
+
+283
+00:20:11,599 --> 00:20:17,319
+entrepreneurs, consultants who, just like Shruti and Lindsey just described, and
+
+284
+00:20:17,319 --> 00:20:22,760
+Shruti's dad specifically, they're nowhere near done being done.
+
+285
+00:20:22,959 --> 00:20:30,479
+Right. So specifically within ASU, we run a program called Venture Devils and Venture
+
+286
+00:20:30,479 --> 00:20:37,280
+Devils wouldn't be what it is without the 50 plus academic affiliates who we employ as
+
+287
+00:20:37,280 --> 00:20:42,439
+venture mentors. And I would argue probably about two thirds of that group are in the
+
+288
+00:20:42,439 --> 00:20:45,400
+55 and 65 plus bracket.
+
+289
+00:20:45,439 --> 00:20:51,079
+And those folks have become some of my most dynamic colleagues in the domain of
+
+290
+00:20:51,079 --> 00:20:52,520
+entrepreneurship and innovation.
+
+291
+00:20:52,719 --> 00:20:55,920
+And I would argue more broadly in the domain of education.
+
+292
+00:20:56,239 --> 00:21:03,040
+So what better way to engage this this population than to pay it forward?
+
+293
+00:21:03,439 --> 00:21:08,800
+Because this is a thing I hear from probably Shruti, people like your dad, now that
+
+294
+00:21:08,800 --> 00:21:13,760
+they've achieved, you know, success in their career and they're at a stable position
+
+295
+00:21:13,760 --> 00:21:16,599
+within their family and their and their circle of friends.
+
+296
+00:21:16,959 --> 00:21:21,760
+Many of these folks are now asking themselves, how do I how do I pay it forward?
+
+297
+00:21:21,760 --> 00:21:25,839
+How do I how do I repay my debts to society?
+
+298
+00:21:26,199 --> 00:21:32,160
+And I think here at ASU and many places like ASU, we have the opportunity to build a
+
+299
+00:21:32,160 --> 00:21:35,119
+platform to engage that that talent.
+
+300
+00:21:35,119 --> 00:21:36,560
+I think Lindsey can talk about that.
+
+301
+00:21:36,560 --> 00:21:41,479
+But then others of us and I'm looking at the audience, Doug specifically and Alex
+
+302
+00:21:41,479 --> 00:21:47,040
+specifically, are a lot like you, Shruti, where they're now excited about how might I add
+
+303
+00:21:47,040 --> 00:21:51,160
+value from a startup perspective, so a non-educational perspective.
+
+304
+00:21:51,160 --> 00:21:57,280
+So I think we have the makings of a really dynamic, you know, Q&A opportunity here,
+
+305
+00:21:58,000 --> 00:22:02,400
+Lindsey, when you and Shruti are ready, because I'm sure a lot of folks in the audience
+
+306
+00:22:02,400 --> 00:22:08,280
+will be wanting to unpack the nuances of both of those domains.
+
+307
+00:22:09,040 --> 00:22:14,959
+So I just want to push on that, the the issue that you brought up just a little further.
+
+308
+00:22:15,959 --> 00:22:22,599
+You are so right that people, I feel like we forget that the folks who are retired have
+
+309
+00:22:22,599 --> 00:22:29,079
+been ex-pilots, ex-scientists, ex-engineers, doctors, lawyers.
+
+310
+00:22:29,439 --> 00:22:35,239
+And somehow we feel like it is OK for them to be, you know, just playing bingo, bunko,
+
+311
+00:22:35,239 --> 00:22:40,520
+mahjong and chilling, you know, but it's not that's not the case.
+
+312
+00:22:40,520 --> 00:22:46,239
+And I think that's why Mirabella is such a great, great organization and such a great
+
+313
+00:22:46,239 --> 00:22:51,640
+community, because you're really giving these folks who are so highly educated, just like
+
+314
+00:22:51,640 --> 00:22:55,920
+all of us, the opportunity to continue to learn, to continue to grow and to find that
+
+315
+00:22:55,920 --> 00:22:57,239
+meaning and purpose in life.
+
+316
+00:22:58,040 --> 00:23:04,000
+It's so important that we consider them not just, OK, you've retired and you're not
+
+317
+00:23:04,000 --> 00:23:05,760
+contributing to the economy anymore.
+
+318
+00:23:06,000 --> 00:23:10,479
+That's not it. You know, there's so much more you want to continue to help them
+
+319
+00:23:10,479 --> 00:23:14,359
+grow, continue to help them learn so that they can come back and, you know, give back
+
+320
+00:23:14,359 --> 00:23:17,160
+to the community and just like the ways they're giving back to ASU.
+
+321
+00:23:17,160 --> 00:23:23,920
+So I really think the way Mirabella is structured, it is such a wonderful place for
+
+322
+00:23:24,160 --> 00:23:28,640
+older adults to come find meaning and purpose in life and find that connectivity with the
+
+323
+00:23:28,640 --> 00:23:33,479
+younger generation, but also the resources of continuing to learn and grow, which is
+
+324
+00:23:33,959 --> 00:23:37,199
+awesome. They're being treated like adults, I think.
+
+325
+00:23:37,199 --> 00:23:41,000
+I feel like sometimes once people retire, we try to treat them like kids.
+
+326
+00:23:41,000 --> 00:23:44,719
+But, you know, they are the most experienced among us.
+
+327
+00:23:44,719 --> 00:23:51,760
+Right. And in my mind, it's like, how are we not, you know, engaging them in extremely,
+
+328
+00:23:51,760 --> 00:23:56,560
+you know, meaningful ways to achieve our collective goals, our collective society's
+
+329
+00:23:56,560 --> 00:24:01,000
+goals? Shruti, let me pitch a question to you, because I don't know how much of your
+
+330
+00:24:01,000 --> 00:24:04,839
+time we have. You have an important client meeting coming up in the life of an
+
+331
+00:24:04,839 --> 00:24:08,560
+entrepreneur that I think everybody in this call is sensitive to.
+
+332
+00:24:09,839 --> 00:24:11,040
+Thank you. I appreciate it.
+
+333
+00:24:11,040 --> 00:24:13,680
+And I really do apologize.
+
+334
+00:24:13,680 --> 00:24:16,359
+It's just something out of the blue that came up.
+
+335
+00:24:16,359 --> 00:24:18,079
+So I but I have 10 minutes.
+
+336
+00:24:18,079 --> 00:24:20,280
+So I really am sorry.
+
+337
+00:24:20,280 --> 00:24:21,560
+I'm very apologetic.
+
+338
+00:24:21,560 --> 00:24:25,160
+You guys can email me at shruti at televeda.com.
+
+339
+00:24:25,160 --> 00:24:30,160
+You can find me on LinkedIn, but I'm terrible at responding to the messages.
+
+340
+00:24:30,160 --> 00:24:31,760
+But I will find it at some point in time.
+
+341
+00:24:31,760 --> 00:24:34,640
+But if you really need to reach me, shruti at televeda.com.
+
+342
+00:24:37,439 --> 00:24:38,760
+No, no, I'm glad.
+
+343
+00:24:38,760 --> 00:24:41,800
+I'm glad. I want people to know about your organization.
+
+344
+00:24:42,599 --> 00:24:44,560
+I would love for you to share a little bit.
+
+345
+00:24:44,560 --> 00:24:51,520
+Just, you know, I'm aware that there are so many innovators and inventors and
+
+346
+00:24:52,920 --> 00:24:55,640
+entrepreneurs that are emerging post-career.
+
+347
+00:24:55,640 --> 00:25:01,599
+Right. Because you have sort of some some clarity, some you have a career of
+
+348
+00:25:01,599 --> 00:25:05,439
+knowledge of information that you can repurpose to be entrepreneurial.
+
+349
+00:25:05,439 --> 00:25:08,439
+But here we are sort of at a very different phase of life,
+
+350
+00:25:09,400 --> 00:25:13,319
+innovating for a phase of life that we haven't yet achieved.
+
+351
+00:25:13,839 --> 00:25:16,520
+And I'm very aware of that.
+
+352
+00:25:16,520 --> 00:25:22,880
+You know, and for my purpose, I am always considerate of being a constant learner.
+
+353
+00:25:22,880 --> 00:25:27,119
+And that's why, you know, our interactions with John and Sandy on the call
+
+354
+00:25:27,839 --> 00:25:33,000
+are important and critically important for us because we're constantly learning.
+
+355
+00:25:33,000 --> 00:25:35,199
+What what ambitions do you have?
+
+356
+00:25:35,199 --> 00:25:37,040
+What do you want? What do you need?
+
+357
+00:25:37,040 --> 00:25:40,680
+Right. Because we're the designers for their experience.
+
+358
+00:25:40,680 --> 00:25:43,839
+Yeah. How do you consider, you know, you're a young entrepreneur
+
+359
+00:25:44,479 --> 00:25:48,400
+developing products and services for a stage of life that you're not in yet.
+
+360
+00:25:48,400 --> 00:25:50,560
+How do you navigate that?
+
+361
+00:25:51,319 --> 00:25:53,160
+That's a great question.
+
+362
+00:25:53,160 --> 00:26:00,400
+We have built everything so far today based on feedback from our users.
+
+363
+00:26:00,400 --> 00:26:01,920
+So from our seniors.
+
+364
+00:26:01,920 --> 00:26:06,520
+And the one thing that I will say is that seniors are not or I shouldn't call them
+
+365
+00:26:06,520 --> 00:26:10,439
+seniors, but our users are not shy to tell us what they don't like
+
+366
+00:26:10,719 --> 00:26:13,040
+and what they like, which is great.
+
+367
+00:26:13,040 --> 00:26:17,359
+But I think everything that we have built has been very custom
+
+368
+00:26:17,719 --> 00:26:20,560
+for for the demographic that we serve.
+
+369
+00:26:20,560 --> 00:26:22,000
+And I'll give you an example.
+
+370
+00:26:22,000 --> 00:26:23,680
+So our software.
+
+371
+00:26:23,680 --> 00:26:30,239
+So we are a virtual recreation center for for older adults
+
+372
+00:26:30,239 --> 00:26:32,920
+and folks with special needs.
+
+373
+00:26:32,920 --> 00:26:36,560
+We have no username, no password, no download.
+
+374
+00:26:36,920 --> 00:26:41,359
+And the reason for that is because our users came back to us and said, hey,
+
+375
+00:26:41,839 --> 00:26:46,640
+when we use Zoom or when we use platforms that require us to remember a password
+
+376
+00:26:47,079 --> 00:26:50,880
+or a dog's first name, it just is really difficult for us
+
+377
+00:26:50,880 --> 00:26:52,640
+to keep a track of all these things.
+
+378
+00:26:52,640 --> 00:26:56,359
+And so can you create something which doesn't have the requirement
+
+379
+00:26:56,359 --> 00:26:58,400
+to do all of this? So we said, OK, fine.
+
+380
+00:26:58,680 --> 00:27:02,239
+Then they also came back to us saying that, you know, we like something
+
+381
+00:27:02,239 --> 00:27:05,560
+where we don't have to download multiple times.
+
+382
+00:27:05,560 --> 00:27:09,839
+So, again, I go back to Zoom because this is, you know, we're using it right now.
+
+383
+00:27:09,839 --> 00:27:13,119
+But if you know you don't, you have to download Zoom and then interact
+
+384
+00:27:13,119 --> 00:27:16,160
+with a class or an audience or whatever it may be.
+
+385
+00:27:16,599 --> 00:27:19,839
+So when we got the feedback that, you know, download is difficult,
+
+386
+00:27:19,839 --> 00:27:24,640
+we took that out. So really listening to your audience is important.
+
+387
+00:27:24,640 --> 00:27:29,000
+And as part of our recreation programs as well, we're constantly doing surveys
+
+388
+00:27:29,000 --> 00:27:31,359
+from our users and what classes do you want to see?
+
+389
+00:27:31,359 --> 00:27:32,680
+What do you want to learn?
+
+390
+00:27:32,680 --> 00:27:38,239
+And I think what I presumed initially was that, OK,
+
+391
+00:27:38,239 --> 00:27:41,199
+we're going to see more classes and people are asking us for
+
+392
+00:27:41,560 --> 00:27:45,719
+how do you play Mahjong or how do you find solitaire online or play like that?
+
+393
+00:27:45,800 --> 00:27:49,400
+But it was so interesting to see the feedback that we got from our
+
+394
+00:27:49,680 --> 00:27:53,280
+users was, can you bring in a NASA scientist
+
+395
+00:27:53,280 --> 00:27:55,800
+to talk about the space mission to Mars?
+
+396
+00:27:56,079 --> 00:28:00,040
+Can you talk about, you know, can you bring can you actually connect us
+
+397
+00:28:00,040 --> 00:28:02,079
+to the to the International Space Station?
+
+398
+00:28:02,079 --> 00:28:03,599
+Which I was like, well, that's a bit much.
+
+399
+00:28:03,599 --> 00:28:05,119
+We might not get there.
+
+400
+00:28:05,119 --> 00:28:08,560
+But we were actually able to get a professor from ASU who worked on,
+
+401
+00:28:09,040 --> 00:28:10,280
+you know, a NASA mission.
+
+402
+00:28:10,280 --> 00:28:14,439
+And he then spoke about and did a series for us.
+
+403
+00:28:14,439 --> 00:28:19,160
+So it's you really have to listen to what they want and then build accordingly.
+
+404
+00:28:19,760 --> 00:28:23,400
+And then you will see that, you know, the adoption in your product
+
+405
+00:28:23,400 --> 00:28:26,040
+then becomes so much so much better.
+
+406
+00:28:26,040 --> 00:28:28,800
+I think, again, going back to the point of.
+
+407
+00:28:30,119 --> 00:28:33,119
+This is an audience that wants to learn, wants to grow
+
+408
+00:28:33,359 --> 00:28:36,199
+and wants to continue to find purpose in life.
+
+409
+00:28:36,199 --> 00:28:38,640
+So when I talk, I can talk about my product.
+
+410
+00:28:38,640 --> 00:28:42,280
+And that's why we try to do more and more educational events,
+
+411
+00:28:42,520 --> 00:28:45,000
+educational classes, things like how do you use?
+
+412
+00:28:45,199 --> 00:28:49,319
+We had a super hit class on how to create Instagram reels.
+
+413
+00:28:49,640 --> 00:28:53,439
+It was really cute to see how they really wanted to learn Instagram
+
+414
+00:28:53,439 --> 00:28:55,640
+and how do you create reels and how do you share that?
+
+415
+00:28:55,839 --> 00:28:56,880
+And what's TikTok?
+
+416
+00:28:56,880 --> 00:28:59,400
+So, again, we use surveys.
+
+417
+00:28:59,400 --> 00:29:01,800
+I didn't take that class, I don't even know what TikTok is.
+
+418
+00:29:03,000 --> 00:29:05,079
+I don't know how to create reels on Instagram.
+
+419
+00:29:06,000 --> 00:29:08,400
+But yeah, so my point is that
+
+420
+00:29:08,400 --> 00:29:12,199
+do surveys take that feedback very seriously.
+
+421
+00:29:12,199 --> 00:29:17,400
+And I think this is a demographic, at least my demographic, which is 75 plus.
+
+422
+00:29:18,160 --> 00:29:22,839
+We see that folks are more than happy to share and give feedback
+
+423
+00:29:22,839 --> 00:29:25,839
+and actually give lengthy feedback and very critical feedback.
+
+424
+00:29:26,199 --> 00:29:29,239
+So but you've got to be open to hearing.
+
+425
+00:29:29,479 --> 00:29:32,119
+Yeah, you've got to be open to hearing and you've got to be constant
+
+426
+00:29:32,119 --> 00:29:34,319
+and very cautious about getting that feedback.
+
+427
+00:29:34,520 --> 00:29:38,280
+Yeah, there's a great if this sparks anything for you all,
+
+428
+00:29:38,280 --> 00:29:41,920
+there's a great book called The Longevity Economy by the director.
+
+429
+00:29:42,160 --> 00:29:45,000
+Joseph Coughlin is the director of the MIT Age Lab,
+
+430
+00:29:45,520 --> 00:29:49,839
+and he talks a lot about how many companies, major companies,
+
+431
+00:29:50,119 --> 00:29:53,319
+I'm talking like, you know, car companies, motorcycle companies,
+
+432
+00:29:53,959 --> 00:29:58,520
+you know, all kinds of companies that have made major missteps
+
+433
+00:29:58,520 --> 00:30:02,239
+in their product designs because they made assumptions
+
+434
+00:30:02,599 --> 00:30:06,920
+about what this user demographic wants and needs.
+
+435
+00:30:06,920 --> 00:30:10,680
+And it turned out to be products that were very antiseptic
+
+436
+00:30:10,680 --> 00:30:13,280
+and very medical and very clinical.
+
+437
+00:30:13,280 --> 00:30:18,239
+And and we're treating these users like patients instead of consumers,
+
+438
+00:30:18,239 --> 00:30:21,520
+instead of active people who have goals and dreams and,
+
+439
+00:30:22,599 --> 00:30:24,280
+you know, opinions.
+
+440
+00:30:24,280 --> 00:30:28,239
+And they totally didn't get who they were designing for.
+
+441
+00:30:28,599 --> 00:30:32,439
+And the consumers rejected their products in a very
+
+442
+00:30:33,000 --> 00:30:38,199
+catastrophically expensive way to say that's not who we think we are.
+
+443
+00:30:38,800 --> 00:30:40,680
+We are, you know, athletes.
+
+444
+00:30:40,680 --> 00:30:42,479
+We are inventors. Right. Right.
+
+445
+00:30:42,479 --> 00:30:45,760
+Like you have projected an identity onto us
+
+446
+00:30:45,760 --> 00:30:48,959
+that is not how we see ourselves, which is critical.
+
+447
+00:30:48,959 --> 00:30:51,199
+If you're a designer and if you're an innovator
+
+448
+00:30:52,199 --> 00:30:56,319
+to really be careful about what you're, you know, what you what assumptions
+
+449
+00:30:56,319 --> 00:30:58,400
+you're making in your designs.
+
+450
+00:30:58,400 --> 00:30:59,640
+Totally, totally.
+
+451
+00:30:59,640 --> 00:31:02,439
+I think the life alert that people wear as a locket
+
+452
+00:31:02,439 --> 00:31:04,479
+that could be designed so much cooler.
+
+453
+00:31:04,800 --> 00:31:07,479
+Like for sure.
+
+454
+00:31:07,479 --> 00:31:10,640
+And it was even down to like, you know, Harley Davidson nailed it
+
+455
+00:31:10,640 --> 00:31:14,319
+and they made this like beautiful bike that was just a little bit lower
+
+456
+00:31:14,680 --> 00:31:18,599
+to help, you know, the ease of getting on and off older users.
+
+457
+00:31:19,079 --> 00:31:21,280
+But they still made it slick and beautiful.
+
+458
+00:31:21,280 --> 00:31:25,400
+And like, right, like they totally got the identity of the user.
+
+459
+00:31:25,640 --> 00:31:28,280
+Yeah, I 100 percent agree.
+
+460
+00:31:28,280 --> 00:31:33,400
+We pay so much attention to our design and how it how it looks,
+
+461
+00:31:33,760 --> 00:31:38,479
+because you need to make people feel like they're active, they're engaged,
+
+462
+00:31:38,479 --> 00:31:41,680
+they're feeling, you know, it's not like they feel like
+
+463
+00:31:41,680 --> 00:31:45,680
+they're going into a professional hospital setting or something like that.
+
+464
+00:31:45,760 --> 00:31:47,719
+So use bright colors.
+
+465
+00:31:47,719 --> 00:31:49,760
+But I see that there are some questions.
+
+466
+00:31:49,760 --> 00:31:51,920
+Yeah, I've got some questions for you.
+
+467
+00:31:51,920 --> 00:31:55,520
+Yeah, I was going to if it's OK, I was going to actually call on
+
+468
+00:31:55,839 --> 00:31:59,560
+Cy and maybe Gabe to to chime in while we still have Shruti here
+
+469
+00:31:59,560 --> 00:32:01,599
+in the next five minutes.
+
+470
+00:32:01,599 --> 00:32:06,800
+But I also want to point out, I love all of this talk about being user centered.
+
+471
+00:32:07,599 --> 00:32:11,760
+So in many of our disciplines at ASU, within engineering, within design,
+
+472
+00:32:11,760 --> 00:32:17,319
+within business, we have this idea of human centered design.
+
+473
+00:32:17,319 --> 00:32:21,119
+Right. So I made a joke earlier on chat about
+
+474
+00:32:21,599 --> 00:32:24,920
+is it better to call these folks users or seniors?
+
+475
+00:32:24,920 --> 00:32:29,400
+But as many of my students will will support, you know, at the core,
+
+476
+00:32:29,400 --> 00:32:30,280
+they're humans, right?
+
+477
+00:32:30,280 --> 00:32:34,079
+And they're human beings with names and personalities and preferences.
+
+478
+00:32:34,079 --> 00:32:38,599
+And and so the more, you know, tuned in, we can be to that customer
+
+479
+00:32:38,599 --> 00:32:42,640
+archetype and that customer experience, the more opportunity
+
+480
+00:32:42,640 --> 00:32:44,439
+we have to build something magical.
+
+481
+00:32:44,439 --> 00:32:47,520
+And it's clear that, Shruti, you're doing that in real time.
+
+482
+00:32:47,880 --> 00:32:51,880
+So, Cy, do you mind chiming in and maybe putting a human voice
+
+483
+00:32:51,880 --> 00:32:54,800
+to your to your connection or to your question on chat?
+
+484
+00:32:56,680 --> 00:32:58,920
+Thank you for the opportunity, Brent.
+
+485
+00:32:58,920 --> 00:33:02,000
+Shruti, your talk has been really insightful.
+
+486
+00:33:02,359 --> 00:33:05,560
+And I have a question for you.
+
+487
+00:33:07,439 --> 00:33:10,719
+Sorry, you're on mute there, Cy.
+
+488
+00:33:10,719 --> 00:33:16,000
+Are telemedicine services available only to rehabilitation centers
+
+489
+00:33:16,000 --> 00:33:18,239
+that house the old people?
+
+490
+00:33:18,239 --> 00:33:22,880
+And are they required to have the necessary technological devices
+
+491
+00:33:22,880 --> 00:33:25,760
+in the house in order to support your software?
+
+492
+00:33:27,880 --> 00:33:31,000
+Yes. So right now,
+
+493
+00:33:31,719 --> 00:33:34,760
+in order to participate on our platform,
+
+494
+00:33:34,760 --> 00:33:38,239
+you have to be a resident of one of our partner organizations.
+
+495
+00:33:38,719 --> 00:33:42,959
+So it's our software is available to any organization,
+
+496
+00:33:42,959 --> 00:33:46,439
+whether it's a senior living community or a rehab community
+
+497
+00:33:46,439 --> 00:33:49,959
+or an adult daycare center or just a nonprofit
+
+498
+00:33:49,959 --> 00:33:53,760
+that provides services to a vulnerable population.
+
+499
+00:33:53,760 --> 00:33:59,000
+So it's not based on living, but it's based on who you are associated with.
+
+500
+00:33:59,719 --> 00:34:03,119
+To your question about do they have to have some sort of a device?
+
+501
+00:34:03,119 --> 00:34:05,160
+The answer is yes.
+
+502
+00:34:05,160 --> 00:34:09,919
+They do need to have some sort of a device that can have Internet on it.
+
+503
+00:34:09,919 --> 00:34:11,159
+And it could be a toaster.
+
+504
+00:34:11,159 --> 00:34:13,280
+But as long as it has Internet on it,
+
+505
+00:34:13,280 --> 00:34:17,760
+we are able to have our platform run on it.
+
+506
+00:34:17,760 --> 00:34:20,679
+So, again, we are a device agnostic.
+
+507
+00:34:20,679 --> 00:34:22,560
+So it doesn't matter phone, iPad,
+
+508
+00:34:23,679 --> 00:34:27,679
+laptop, computer, whatever that might that might look like.
+
+509
+00:34:28,040 --> 00:34:32,679
+Now, we have some folks, of course, who have their own personal devices.
+
+510
+00:34:32,679 --> 00:34:36,320
+But then when you go into communities that are low income,
+
+511
+00:34:36,320 --> 00:34:39,919
+then your organization is the one that purchases the devices
+
+512
+00:34:39,919 --> 00:34:42,280
+and then provides it to this demographic.
+
+513
+00:34:42,280 --> 00:34:45,000
+Now, one of the myths that I really do want to talk about
+
+514
+00:34:45,000 --> 00:34:49,199
+is that people assume that this demographic is not tech savvy
+
+515
+00:34:49,320 --> 00:34:51,280
+and they don't have devices.
+
+516
+00:34:51,280 --> 00:34:54,199
+These are not 100 percent true.
+
+517
+00:34:54,399 --> 00:35:00,959
+Eighty five percent of people in this demographic have the have a smartphone.
+
+518
+00:35:01,159 --> 00:35:05,399
+And in fact, I want to say about I think the number is over 65 percent
+
+519
+00:35:05,399 --> 00:35:09,439
+actually spend several hours on Facebook already today.
+
+520
+00:35:10,000 --> 00:35:14,239
+And the age like people who are now coming into this demographic
+
+521
+00:35:14,360 --> 00:35:17,760
+have grown up with Facebook and smartphones and all of that.
+
+522
+00:35:18,120 --> 00:35:22,199
+And those ideas that, you know,
+
+523
+00:35:22,199 --> 00:35:25,199
+this demographic is not going to be very tech savvy.
+
+524
+00:35:25,199 --> 00:35:26,520
+It takes a lot of time.
+
+525
+00:35:26,520 --> 00:35:32,120
+Again, I think keep in mind that everything we use today has had an adoption.
+
+526
+00:35:32,840 --> 00:35:34,000
+We didn't have a microwave.
+
+527
+00:35:34,000 --> 00:35:35,639
+We didn't have a flat screen TV.
+
+528
+00:35:35,639 --> 00:35:37,800
+We had our bathrooms outside our house.
+
+529
+00:35:37,800 --> 00:35:39,679
+You know, everything has changed over time.
+
+530
+00:35:39,679 --> 00:35:42,239
+And this demographic has learned how to change and evolve.
+
+531
+00:35:42,679 --> 00:35:45,399
+So you just have to be patient with them.
+
+532
+00:35:45,399 --> 00:35:47,239
+And I think that's where people lose,
+
+533
+00:35:48,520 --> 00:35:50,120
+you know, that's where they lose traction,
+
+534
+00:35:50,120 --> 00:35:52,280
+because they're not patient with teaching them
+
+535
+00:35:52,479 --> 00:35:55,520
+and not patient with building something that is meant for them.
+
+536
+00:35:55,840 --> 00:35:59,360
+So if you're if that's something that you were wondering that,
+
+537
+00:35:59,360 --> 00:36:03,520
+oh, I don't know if I should build like my grandma and my tech support all the time.
+
+538
+00:36:03,520 --> 00:36:06,959
+And I think about that again.
+
+539
+00:36:08,919 --> 00:36:13,639
+That's great. Also, so that means individual
+
+540
+00:36:13,760 --> 00:36:17,280
+elderly don't have access to their platform.
+
+541
+00:36:18,000 --> 00:36:23,280
+So if you're talking about can you buy this for your parent,
+
+542
+00:36:23,280 --> 00:36:27,000
+grandparent, loved one at a month as a monthly subscription,
+
+543
+00:36:27,000 --> 00:36:30,159
+the answer is, unfortunately, no, not at this time.
+
+544
+00:36:30,800 --> 00:36:35,199
+I think I wish I did because we're going into the holiday season
+
+545
+00:36:35,199 --> 00:36:39,760
+and it would be a great way to see how this would work.
+
+546
+00:36:39,760 --> 00:36:42,159
+But we are we're not a B2C.
+
+547
+00:36:42,159 --> 00:36:45,280
+We're not a business to consumer product.
+
+548
+00:36:45,919 --> 00:36:49,760
+We are a business to business enterprise.
+
+549
+00:36:50,879 --> 00:36:56,159
+That being said, we are right now we do have a COVID response
+
+550
+00:36:56,159 --> 00:36:57,800
+from the Televita team.
+
+551
+00:36:57,800 --> 00:37:00,959
+So if anybody on this call has a parent,
+
+552
+00:37:00,959 --> 00:37:03,560
+grandparent, loved one, no matter where they are in the country,
+
+553
+00:37:03,879 --> 00:37:08,239
+if you think that they are feeling, you know, that they're inside their homes a lot,
+
+554
+00:37:08,239 --> 00:37:12,800
+they're not able to get out, they may be at a risk of loneliness or isolation,
+
+555
+00:37:12,800 --> 00:37:16,159
+or you just feel that they want to do something fun and meet other people.
+
+556
+00:37:16,439 --> 00:37:17,479
+Please reach out to me.
+
+557
+00:37:17,479 --> 00:37:21,639
+We're giving our membership for free during this period of time
+
+558
+00:37:21,639 --> 00:37:25,040
+so that they can stay connected and find and find an organization.
+
+559
+00:37:25,040 --> 00:37:29,199
+I recently had someone join our platform
+
+560
+00:37:29,199 --> 00:37:32,520
+who lost his partner a few weeks back
+
+561
+00:37:32,520 --> 00:37:35,879
+and really is at the risk of isolation and loneliness.
+
+562
+00:37:35,879 --> 00:37:38,919
+But he's now on our platform, made friends,
+
+563
+00:37:38,919 --> 00:37:42,399
+instantly connected with other people who had the same experience.
+
+564
+00:37:42,399 --> 00:37:46,600
+And now is part of our Facebook group and chatting.
+
+565
+00:37:46,600 --> 00:37:51,679
+So if you have anything like that, that you would like to reach out to me about, please.
+
+566
+00:37:53,199 --> 00:37:55,280
+Great. That's so cool.
+
+567
+00:37:55,280 --> 00:37:56,360
+Yeah, thanks, Sai.
+
+568
+00:37:56,360 --> 00:38:00,000
+And before we get to Gabe and Doug and others who are asking great questions,
+
+569
+00:38:00,399 --> 00:38:03,199
+I want to be respectful of Shruti's time.
+
+570
+00:38:03,239 --> 00:38:09,879
+Lindsay, do you want to wrap up and let Shruti go from her perspective?
+
+571
+00:38:10,439 --> 00:38:12,919
+Content, I think you know enough to be dangerous
+
+572
+00:38:12,919 --> 00:38:15,879
+where we can probably address a lot of the questions that we're getting on chat
+
+573
+00:38:16,239 --> 00:38:21,000
+on behalf of Shruti, but certainly want to be respectful of her situation.
+
+574
+00:38:21,760 --> 00:38:24,399
+Thank you. And again, please feel free to email me, you guys.
+
+575
+00:38:24,399 --> 00:38:27,199
+I apologize for for this.
+
+576
+00:38:28,679 --> 00:38:29,679
+Great.
+
+577
+00:38:30,360 --> 00:38:31,399
+Oh, Lindsay's on mute.
+
+578
+00:38:31,399 --> 00:38:33,520
+Lindsay, you have to say goodbye.
+
+579
+00:38:33,520 --> 00:38:35,760
+Sorry. Bye, Shruti.
+
+580
+00:38:35,760 --> 00:38:38,120
+Thank you so much for joining us.
+
+581
+00:38:38,120 --> 00:38:43,000
+We'll make sure that everybody's got your email and has your website as well
+
+582
+00:38:43,000 --> 00:38:45,439
+so they can follow up on what you're doing.
+
+583
+00:38:45,439 --> 00:38:47,679
+Perfect. Thank you so much, Lindsay.
+
+584
+00:38:47,679 --> 00:38:48,679
+Thank you so much, Brent.
+
+585
+00:38:48,679 --> 00:38:49,840
+And thanks, everybody.
+
+586
+00:38:49,840 --> 00:38:51,760
+Have a wonderful weekend. Stay safe.
+
+587
+00:38:52,800 --> 00:38:54,399
+Thanks, Shruti. Bye. Thank you.
+
+588
+00:38:57,159 --> 00:39:00,959
+So, Lindsay, do you want to bring us back to the larger discussion point?
+
+589
+00:39:00,959 --> 00:39:05,560
+I think obviously Televita is a very compelling platform,
+
+590
+00:39:05,560 --> 00:39:08,959
+and I know many of the folks here are actually considering their own
+
+591
+00:39:09,600 --> 00:39:13,719
+interventions into this dynamic economy opportunity.
+
+592
+00:39:14,520 --> 00:39:18,239
+But I think I think it'd be really useful maybe for you to tell us
+
+593
+00:39:18,239 --> 00:39:21,199
+a little bit more about Mirabella and maybe a little bit more about
+
+594
+00:39:21,199 --> 00:39:25,879
+your entrepreneurial forays into this aging economy.
+
+595
+00:39:26,280 --> 00:39:28,360
+And we maybe open it up from there.
+
+596
+00:39:28,360 --> 00:39:31,320
+Yeah. So, oh, this is John.
+
+597
+00:39:31,320 --> 00:39:34,040
+Just just really quickly, just let everybody know that like
+
+598
+00:39:34,520 --> 00:39:38,239
+you've got to like Sandy and I are 74.
+
+599
+00:39:38,800 --> 00:39:42,439
+So we'll answer any questions that you that you all might have.
+
+600
+00:39:42,439 --> 00:39:46,040
+Thank you. I was I didn't want to call you out in case you were
+
+601
+00:39:46,320 --> 00:39:47,760
+wanting to be flies on the wall.
+
+602
+00:39:47,760 --> 00:39:53,320
+But I hope that everybody on this call is noticing that I'm super,
+
+603
+00:39:53,679 --> 00:39:57,080
+you know, open and collaborative about talking about this stuff
+
+604
+00:39:57,760 --> 00:40:01,000
+because John and Sandy, in my opinion, are co-creators.
+
+605
+00:40:01,360 --> 00:40:04,760
+They are, you know, part of every discussion,
+
+606
+00:40:04,760 --> 00:40:09,760
+of every design decision we make about how to integrate Mirabella into ASU.
+
+607
+00:40:10,520 --> 00:40:14,120
+So let me kind of set up how what Trudy's doing is
+
+608
+00:40:14,479 --> 00:40:17,840
+is differentiated from other things going on in this space.
+
+609
+00:40:18,679 --> 00:40:21,600
+Ninety percent of people
+
+610
+00:40:21,600 --> 00:40:24,239
+in post-retirement want to what they call age in place,
+
+611
+00:40:24,239 --> 00:40:27,080
+meaning I want to stay in my home as long as possible.
+
+612
+00:40:27,520 --> 00:40:30,360
+Dang it, I paid 40 years into this mortgage
+
+613
+00:40:30,360 --> 00:40:32,919
+and nobody is going to, you know, take me out of my house.
+
+614
+00:40:33,320 --> 00:40:37,280
+Well, the reality is, you know, as as we all as we get older,
+
+615
+00:40:37,280 --> 00:40:41,000
+we have unexpected medical events and a lot of folks are saying,
+
+616
+00:40:41,159 --> 00:40:45,159
+I don't want my kids to suddenly have to deal with the burden of making
+
+617
+00:40:45,479 --> 00:40:48,000
+you know, an urgent medical decision on my behalf.
+
+618
+00:40:48,000 --> 00:40:50,360
+I don't want them to have to uproot from their mortgage.
+
+619
+00:40:50,360 --> 00:40:53,000
+That's, you know, 2000 miles away.
+
+620
+00:40:53,000 --> 00:40:54,280
+I want all of this stuff.
+
+621
+00:40:54,280 --> 00:40:58,159
+I want peace of mind that I will be able to have the care
+
+622
+00:40:58,159 --> 00:41:00,239
+I need at the point that I need it.
+
+623
+00:41:01,080 --> 00:41:03,840
+And that is what we call a life plan community,
+
+624
+00:41:04,439 --> 00:41:08,879
+which means it is a retirement community that has primarily independent living.
+
+625
+00:41:08,879 --> 00:41:11,919
+So essentially apartments, right, or condos or whatever,
+
+626
+00:41:11,919 --> 00:41:14,159
+just anything you can imagine in terms of
+
+627
+00:41:15,600 --> 00:41:17,800
+what you'd have in like an apartment complex.
+
+628
+00:41:17,800 --> 00:41:18,679
+But then they have
+
+629
+00:41:21,040 --> 00:41:22,879
+layers of additional care.
+
+630
+00:41:22,879 --> 00:41:25,879
+So there's like there's a assisted living unit,
+
+631
+00:41:25,919 --> 00:41:29,360
+which means a certain level of in-home
+
+632
+00:41:30,239 --> 00:41:32,280
+care being provided to everybody that lives there.
+
+633
+00:41:32,560 --> 00:41:35,760
+Then there's memory care in case there's some cognitive decline.
+
+634
+00:41:35,919 --> 00:41:38,320
+And then there's skilled nursing, which, you know,
+
+635
+00:41:38,320 --> 00:41:41,760
+if you've gone to the hospital and you need to recover from a procedure
+
+636
+00:41:42,439 --> 00:41:44,800
+and you don't want to be in the hospital for nine weeks,
+
+637
+00:41:44,800 --> 00:41:47,399
+you can come and be in the skilled nursing facility.
+
+638
+00:41:47,399 --> 00:41:51,560
+So a life plan community has all of these levels of care.
+
+639
+00:41:51,560 --> 00:41:54,840
+And a lot of people like to live in these this model
+
+640
+00:41:54,840 --> 00:41:58,600
+because it gives you a sense that like when I need the care, it'll be there.
+
+641
+00:41:58,600 --> 00:42:01,000
+But until then, I'll just go about my day
+
+642
+00:42:01,000 --> 00:42:04,639
+and and not be far from the community that I that I've chosen.
+
+643
+00:42:05,040 --> 00:42:07,679
+So that's really what Mirabella is. It's a life plan community.
+
+644
+00:42:07,679 --> 00:42:11,479
+But what makes it unique is that it is a university based retirement community,
+
+645
+00:42:11,479 --> 00:42:14,600
+which means it is on Tempe's campus.
+
+646
+00:42:14,600 --> 00:42:16,159
+And that is not an accident.
+
+647
+00:42:16,159 --> 00:42:19,520
+That is very sought after property.
+
+648
+00:42:19,959 --> 00:42:22,239
+But we put a retirement community there.
+
+649
+00:42:22,239 --> 00:42:27,120
+I mean, the leaders of this university did because one of the main missions
+
+650
+00:42:27,120 --> 00:42:31,439
+of ASU is how can we make learning available to everybody
+
+651
+00:42:31,439 --> 00:42:34,159
+from every background and at every stage of life?
+
+652
+00:42:34,679 --> 00:42:39,000
+And universities, traditional universities have down pat this idea of.
+
+653
+00:42:41,000 --> 00:42:45,199
+You know, teaching and educating the 18 to 22 year old demographic
+
+654
+00:42:45,199 --> 00:42:49,040
+and are starting to get better at educating post-traditionally aged students,
+
+655
+00:42:49,760 --> 00:42:54,840
+you know, people who started college and dropped out and then came back
+
+656
+00:42:54,840 --> 00:42:58,679
+or working parents or veterans, right, people who are at a different stage of life.
+
+657
+00:42:59,040 --> 00:43:03,040
+But what ASU is entering into, and this is where I think for those of you
+
+658
+00:43:03,040 --> 00:43:06,280
+who like who aren't entrepreneurs, but consider yourself entrepreneurs,
+
+659
+00:43:06,919 --> 00:43:11,959
+I'm that right, like I'm working within the university to realize a vision
+
+660
+00:43:11,959 --> 00:43:15,199
+for how can a university, a public university
+
+661
+00:43:15,199 --> 00:43:18,760
+meet the needs of learners after they've completed their career?
+
+662
+00:43:19,199 --> 00:43:20,959
+They're not learning to get a degree.
+
+663
+00:43:20,959 --> 00:43:22,919
+They're not learning to put it on their resume.
+
+664
+00:43:22,919 --> 00:43:25,719
+They're not learning to impress their employer and get a promotion.
+
+665
+00:43:26,360 --> 00:43:28,639
+They are learning for the love of learning.
+
+666
+00:43:29,040 --> 00:43:33,080
+And what does what is a university's role in responding to the needs of human
+
+667
+00:43:33,080 --> 00:43:35,919
+of human learning throughout their lifetime?
+
+668
+00:43:35,919 --> 00:43:37,399
+And that's really what Mirabella is.
+
+669
+00:43:37,399 --> 00:43:41,479
+It's an innovation to respond to that design imperative.
+
+670
+00:43:42,679 --> 00:43:46,000
+And so what we're doing is doing a lot of listening, learning
+
+671
+00:43:46,000 --> 00:43:48,679
+and co-creating with our friends, John and Sandy here.
+
+672
+00:43:48,679 --> 00:43:53,280
+And 300 other people who who want to have a voice
+
+673
+00:43:53,280 --> 00:43:57,520
+and transforming essentially what retirement can look like when you take it.
+
+674
+00:43:57,520 --> 00:44:01,199
+You know, you know, Sun City, which is, you know, these retirement communities
+
+675
+00:44:01,199 --> 00:44:02,639
+20 miles outside of urban centers.
+
+676
+00:44:02,639 --> 00:44:06,040
+What happens when you put them right in the center of an urban center
+
+677
+00:44:06,360 --> 00:44:09,679
+and start interacting with students?
+
+678
+00:44:09,679 --> 00:44:13,280
+And my sort of inspiration for getting into this field
+
+679
+00:44:13,280 --> 00:44:16,679
+as I was a Peace Corps volunteer and when I was in Honduras,
+
+680
+00:44:16,679 --> 00:44:21,840
+I would see these communities that were in intergenerational interdependent.
+
+681
+00:44:22,239 --> 00:44:25,399
+Right. So you'd have grandparents watching grandkids
+
+682
+00:44:25,399 --> 00:44:29,360
+so that the parents could go to work and make an income for the whole family.
+
+683
+00:44:29,360 --> 00:44:33,239
+And you'd see these family systems where everybody was thriving
+
+684
+00:44:33,239 --> 00:44:35,159
+when they leaned on one another.
+
+685
+00:44:35,159 --> 00:44:38,439
+And so similarly, some part of the vision of Mirabella is
+
+686
+00:44:38,439 --> 00:44:42,959
+how can we ensure student success when we put post-professionals
+
+687
+00:44:42,959 --> 00:44:44,600
+with pre-professionals?
+
+688
+00:44:44,600 --> 00:44:49,360
+What sort of magic can happen when we when we put them in close proximity
+
+689
+00:44:49,360 --> 00:44:52,959
+together and create these sort of intergenerational connections?
+
+690
+00:44:53,800 --> 00:44:55,520
+So that's the premise of Mirabella.
+
+691
+00:44:55,520 --> 00:44:58,840
+And I'll leave it to Brent to kind of see whether or not
+
+692
+00:44:58,840 --> 00:45:02,000
+we want to scope out to some of the questions.
+
+693
+00:45:02,879 --> 00:45:07,159
+No, that's fantastic, because I have a sense that some of the folks
+
+694
+00:45:07,159 --> 00:45:09,439
+that have joined the call, A, didn't know it existed.
+
+695
+00:45:09,879 --> 00:45:13,439
+And B, if they did know it existed, might be scratching their head
+
+696
+00:45:13,439 --> 00:45:17,239
+as to what the heck are these people, John and Sandy, thinking?
+
+697
+00:45:18,199 --> 00:45:19,600
+Moving on to...
+
+698
+00:45:19,600 --> 00:45:21,919
+You can ask them. Ask John and Sandy, what are you thinking?
+
+699
+00:45:22,320 --> 00:45:26,040
+Well, so in addition to that question, John and Sandy, what were you thinking?
+
+700
+00:45:26,320 --> 00:45:28,919
+I think Doug had a question earlier on chat.
+
+701
+00:45:29,360 --> 00:45:31,439
+And maybe, Doug, if you're willing to unmute,
+
+702
+00:45:32,280 --> 00:45:36,760
+kind of asking a more broad question about health and activity
+
+703
+00:45:37,120 --> 00:45:41,679
+as it relates to this unique stage of life.
+
+704
+00:45:41,679 --> 00:45:45,040
+So, Doug, do you want to say hi to everybody and more specifically,
+
+705
+00:45:45,040 --> 00:45:49,320
+Lindsey and John and Sandy, who is in the background with John?
+
+706
+00:45:50,679 --> 00:45:52,719
+First of all, I'm just really happy to be here.
+
+707
+00:45:52,719 --> 00:45:54,360
+I think it's a super interesting talk.
+
+708
+00:45:54,360 --> 00:45:58,520
+I think the idea of a retirement community on ASU campus
+
+709
+00:45:58,520 --> 00:46:01,239
+sounds like an excellent opportunity, just like Lindsey.
+
+710
+00:46:01,239 --> 00:46:04,959
+You're talking about this interconnectedness between generations.
+
+711
+00:46:05,000 --> 00:46:06,320
+Super fascinating.
+
+712
+00:46:06,320 --> 00:46:10,199
+The thing that I'm researching in particular, though, is physical activity.
+
+713
+00:46:11,199 --> 00:46:13,879
+You know, there are very few miracle drugs in this world,
+
+714
+00:46:13,879 --> 00:46:16,080
+but one of them is physical activity.
+
+715
+00:46:16,080 --> 00:46:20,679
+And there's a myriad of benefits, including, you know, like I said in the chat,
+
+716
+00:46:20,679 --> 00:46:23,040
+it can reduce the prevalence of chronic disease.
+
+717
+00:46:23,639 --> 00:46:28,280
+The cost, the annual health care costs for individuals over 50 is $890 billion.
+
+718
+00:46:28,280 --> 00:46:31,679
+Four out of five of the most expensive procedures are related to chronic disease
+
+719
+00:46:32,040 --> 00:46:35,399
+that is likely preventable with physical activity.
+
+720
+00:46:35,399 --> 00:46:39,520
+Despite this, we know that over 31 million Americans over the age of 50
+
+721
+00:46:39,959 --> 00:46:41,280
+are totally sedentary.
+
+722
+00:46:41,280 --> 00:46:43,399
+That means they have zero physical activity.
+
+723
+00:46:43,399 --> 00:46:47,399
+So I'm curious to learn about your perspectives on this
+
+724
+00:46:47,399 --> 00:46:51,320
+and maybe understand the user perspective.
+
+725
+00:46:51,439 --> 00:46:54,679
+And so that's why I'm here.
+
+726
+00:46:54,679 --> 00:46:56,879
+I'll defer to John and Sandy.
+
+727
+00:46:56,879 --> 00:47:00,239
+I can speak to the design of Mirabella and how we're tackling that,
+
+728
+00:47:00,239 --> 00:47:02,439
+but I'd love to hear
+
+729
+00:47:02,760 --> 00:47:06,600
+whether or not that was part of John and Sandy's decision to move to Mirabella.
+
+730
+00:47:07,439 --> 00:47:09,520
+Yeah, this is John.
+
+731
+00:47:11,239 --> 00:47:13,800
+Yeah, I'm fairly physically active,
+
+732
+00:47:15,000 --> 00:47:17,399
+but let me just kind of tell you
+
+733
+00:47:18,360 --> 00:47:20,439
+a little bit about quickly through my life.
+
+734
+00:47:20,879 --> 00:47:25,560
+I was a naval officer when I was young, younger, you know, in my 30s.
+
+735
+00:47:25,879 --> 00:47:29,199
+You know, I would run five miles, about five miles a day,
+
+736
+00:47:29,199 --> 00:47:31,199
+ride my bike about 15.
+
+737
+00:47:31,199 --> 00:47:35,159
+Sandy would ride her bike every day.
+
+738
+00:47:35,679 --> 00:47:38,560
+She would alternate riding her bike about 12 miles.
+
+739
+00:47:38,560 --> 00:47:41,120
+And then the next day she'd run five.
+
+740
+00:47:41,840 --> 00:47:45,080
+But when I got to like 55,
+
+741
+00:47:45,760 --> 00:47:47,919
+it was like running was difficult.
+
+742
+00:47:48,360 --> 00:47:51,719
+So I kept, you know, I run maybe once or twice a week.
+
+743
+00:47:52,280 --> 00:47:54,520
+Continue with the bike riding is no problem.
+
+744
+00:47:54,520 --> 00:47:58,879
+But so then the dilemma with bike riding is it's not that
+
+745
+00:47:58,879 --> 00:48:03,800
+I was afraid of bike riding, but I had a couple of spectacular accidents
+
+746
+00:48:04,000 --> 00:48:06,679
+on my bike, which if anybody's a bike rider knows.
+
+747
+00:48:07,199 --> 00:48:10,239
+So, you know, now I'm getting now I'm getting to be in the 60s.
+
+748
+00:48:10,280 --> 00:48:13,479
+Now, if I fall off my bike and one of these spectacular accidents
+
+749
+00:48:13,479 --> 00:48:17,360
+where I was just a little scratched up and bloody, you know, when I was 45,
+
+750
+00:48:17,520 --> 00:48:18,840
+I might break something.
+
+751
+00:48:18,840 --> 00:48:21,479
+OK, so so the bike is gone by the wayside.
+
+752
+00:48:21,479 --> 00:48:25,159
+Although I really, really like riding my bike.
+
+753
+00:48:25,159 --> 00:48:29,000
+And I think when we get over to Mirabella, I can zip over to the,
+
+754
+00:48:30,080 --> 00:48:33,320
+you know, the trail along Teddy Town Lake.
+
+755
+00:48:33,320 --> 00:48:36,080
+And I can probably get in a good good couple of miles
+
+756
+00:48:36,080 --> 00:48:39,080
+without having to worry about cars and stuff like that.
+
+757
+00:48:39,679 --> 00:48:41,919
+You know, I know that I've slowed down a little bit.
+
+758
+00:48:41,959 --> 00:48:43,959
+I used to be able to do math in my head.
+
+759
+00:48:43,959 --> 00:48:45,919
+I could do trig in my head.
+
+760
+00:48:45,919 --> 00:48:48,439
+Now I have to write it down.
+
+761
+00:48:48,439 --> 00:48:52,879
+You know, you've got to recognize what your limitations are.
+
+762
+00:48:52,879 --> 00:48:57,800
+But I still do a lot of well, the covid businesses really screwed me up a bit.
+
+763
+00:48:57,800 --> 00:49:01,679
+But on Fridays, we used to when I was when we were living in Mesa,
+
+764
+00:49:01,919 --> 00:49:06,080
+I would I would we would hike every Friday.
+
+765
+00:49:06,719 --> 00:49:11,760
+We would generally go at least at least six miles, six miles.
+
+766
+00:49:11,760 --> 00:49:15,080
+If we were climbing, if we were not climbing, we'd go about 10.
+
+767
+00:49:15,840 --> 00:49:18,479
+So now I could continue to do that.
+
+768
+00:49:18,479 --> 00:49:22,560
+I don't like to hike alone anymore because not that I'm afraid.
+
+769
+00:49:22,879 --> 00:49:25,040
+It's just it's not safe.
+
+770
+00:49:25,040 --> 00:49:28,360
+And besides that, Sandy, kill me if I go, you know, go on my own.
+
+771
+00:49:29,040 --> 00:49:33,439
+So, you know, we carry a spot when we do hike in case we get into trouble.
+
+772
+00:49:33,439 --> 00:49:35,800
+We can you know, we've had to use it once.
+
+773
+00:49:35,800 --> 00:49:39,080
+And it was pretty, pretty interesting to see all the helicopters and,
+
+774
+00:49:39,439 --> 00:49:44,879
+you know, and rescue ATVs, you know, come after one of the guys that we had problems with.
+
+775
+00:49:45,360 --> 00:49:47,159
+But so I don't hike anymore alone.
+
+776
+00:49:47,159 --> 00:49:48,399
+So that's a challenge.
+
+777
+00:49:48,399 --> 00:49:51,840
+And there are some hiking groups around, but they don't, you know,
+
+778
+00:49:51,840 --> 00:49:55,719
+and I don't mean to be bragging or anything, but they're too tame for me.
+
+779
+00:49:55,840 --> 00:50:00,560
+So so now I'm doing some other things, you know, until we get back down to Mirabella.
+
+780
+00:50:00,560 --> 00:50:06,399
+But now as I get older and, you know, I'm probably not going to be able to hike that much.
+
+781
+00:50:06,800 --> 00:50:08,479
+But there's a gym right there.
+
+782
+00:50:08,600 --> 00:50:09,439
+I can walk.
+
+783
+00:50:09,439 --> 00:50:10,439
+There's a lot of walking.
+
+784
+00:50:10,439 --> 00:50:12,199
+I can climb a mountain every day.
+
+785
+00:50:12,199 --> 00:50:19,000
+That's not not like climbing, you know, to to Everest or going up to Flatiron.
+
+786
+00:50:19,360 --> 00:50:24,320
+But, you know, for a you know, for an 80 year old, doing that once a day is probably not all that bad.
+
+787
+00:50:24,320 --> 00:50:26,760
+If I can do that, I'd be be happy.
+
+788
+00:50:27,120 --> 00:50:33,040
+But I do think that Doug's got a good point and that you've really got to keep active.
+
+789
+00:50:33,040 --> 00:50:37,439
+I don't know how you motivate people to stay active.
+
+790
+00:50:39,040 --> 00:50:41,959
+You know, I know a lot of older people and they just don't do anything.
+
+791
+00:50:41,959 --> 00:50:46,040
+And I don't know, Doug, there's not there's your opportunity.
+
+792
+00:50:46,080 --> 00:50:51,520
+You know, how can you you know, you don't have to you're preaching to the choir if you talk to me.
+
+793
+00:50:51,520 --> 00:50:58,879
+But, you know, our hiking group was only five people out of the core group out of, you know, probably a couple of hundred.
+
+794
+00:50:58,879 --> 00:51:01,959
+If we take all five of us, we probably knew three or four hundred people.
+
+795
+00:51:02,399 --> 00:51:07,479
+Some of them would go with us and, you know, they'd go once or twice and then they would just sort of like drop out.
+
+796
+00:51:07,959 --> 00:51:12,320
+I think you've hit right on right on one of the thing, one of the key attributes.
+
+797
+00:51:12,879 --> 00:51:15,439
+And there's a book called Younger next year.
+
+798
+00:51:15,439 --> 00:51:19,520
+And then there's one for women that basically say exactly what you're saying.
+
+799
+00:51:20,080 --> 00:51:22,479
+You know, that people don't follow that.
+
+800
+00:51:22,520 --> 00:51:26,479
+So I hope that long winded discussion was helpful.
+
+801
+00:51:28,600 --> 00:51:32,040
+In terms of Mirabelle's design, you know, this is no secret.
+
+802
+00:51:32,639 --> 00:51:37,360
+It's because it's, you know, designed by health care professionals.
+
+803
+00:51:37,679 --> 00:51:40,000
+This is absolutely part of its design.
+
+804
+00:51:41,120 --> 00:51:47,199
+And part of the way that we have tackled that is is not I'm not including myself in this.
+
+805
+00:51:47,199 --> 00:51:54,600
+But the architects and the and the university leaders, because it's right on campus, it increases walkability factor exponentially.
+
+806
+00:51:54,600 --> 00:52:02,639
+Right. Because if you are interested in performing arts, it is much more likely that you are going to walk to, you know,
+
+807
+00:52:02,639 --> 00:52:05,600
+Gammage or walk to the Galvin Playhouse or whatever.
+
+808
+00:52:06,479 --> 00:52:13,800
+And by the end of the day, I mean, I don't know if you if you're on campus, but I'm at ten thousand steps easily at the end of the day on campus.
+
+809
+00:52:13,800 --> 00:52:29,360
+And so just by increasing the power of proximity to the things that do motivate them, that do inspire them, that do spark, you know, whatever, the life force in a human, you're just going to get steps.
+
+810
+00:52:29,360 --> 00:52:32,159
+You're going to get walking as a byproduct of that.
+
+811
+00:52:32,159 --> 00:52:40,560
+And and to me, that's one of the most exciting things is there's very few barriers to engagement and health at Mirabella.
+
+812
+00:52:41,280 --> 00:52:49,199
+It's not like this is one mile off campus where they have to schedule a bus to come to campus, you know, and make it make it a whole day of it.
+
+813
+00:52:49,600 --> 00:52:54,800
+They can just wander downstairs and go for a coffee and then maybe get caught up with something here and notice something there.
+
+814
+00:52:54,800 --> 00:53:02,840
+And by the end of the day, they have not only engaged in a meaningful way or whatever way that, you know, is meaningful to them, but they're walking right.
+
+815
+00:53:02,840 --> 00:53:04,679
+They're moving around there. They're doing that.
+
+816
+00:53:04,679 --> 00:53:09,800
+And that is going to be a huge, huge benefit, I think, for everybody living there.
+
+817
+00:53:11,560 --> 00:53:31,000
+I just want to say thanks, John, for giving basically what what we call in the domain of entrepreneurship and innovation management the equivalent to a customer interview or a user conversation.
+
+818
+00:53:31,719 --> 00:53:39,399
+So on behalf of Doug, thank you, John, for that insight that you shared.
+
+819
+00:53:39,760 --> 00:53:43,439
+And Lindsay, I think I speak on behalf of those people here.
+
+820
+00:53:43,439 --> 00:53:46,959
+We're really excited to see what you're describing come to life.
+
+821
+00:53:47,439 --> 00:54:02,639
+And, you know, if you are an innovator who is focused on solving friction points, challenges, problems demonstrated within this this new and exciting longevity economy.
+
+822
+00:54:03,360 --> 00:54:07,600
+Personally, based on the stats you shared earlier, I can't wait to live to 100 years old.
+
+823
+00:54:08,120 --> 00:54:15,199
+And also, I am targeting, you know, the mid to late 2030s as my retirement date.
+
+824
+00:54:15,800 --> 00:54:23,560
+And I personally don't see myself doing any kind of standard retirement stuff.
+
+825
+00:54:23,560 --> 00:54:26,840
+I hope to be living in Mirabella, quite frankly, first of all.
+
+826
+00:54:27,239 --> 00:54:34,919
+And then second of all, I hope to continue to play an entrepreneurial role at ASU or in other places within the community.
+
+827
+00:54:35,600 --> 00:54:38,320
+So, Lindsay, thank you so much.
+
+828
+00:54:38,479 --> 00:54:46,360
+You're certainly, if not the foremost expert in this domain at ASU, you're definitely one of the leading thought leaders.
+
+829
+00:54:46,760 --> 00:54:52,679
+So to have you here to share and guide this conversation is extremely powerful.
+
+830
+00:54:53,520 --> 00:54:54,800
+So we're right at an hour.
+
+831
+00:54:55,120 --> 00:54:57,159
+I'm going to go ahead and stop the recording.
+
+832
+00:54:57,879 --> 00:55:02,560
+But then hopefully if folks have time, we can continue to engage in some Q&A.
+
+833
+00:55:02,719 --> 00:55:05,639
+So on behalf of everybody here, thank you, Lindsay.
+
+834
+00:55:05,719 --> 00:55:07,040
+And thanks to Shruti as well.
+
+835
+00:55:08,639 --> 00:55:09,719
+Round of applause.
+
+836
+00:55:11,159 --> 00:55:12,360
+Yay. Thank you, everyone.
+
+837
+00:55:13,000 --> 00:55:14,239
+Anybody else wants to nerd out?
+
+

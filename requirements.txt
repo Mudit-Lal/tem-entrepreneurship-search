@@ -1,0 +1,16 @@
+# LlamaIndex dependencies
+llama-index-core
+llama-index-llms-openai
+llama-index-embeddings-openai
+
+# OpenAI API
+openai
+
+# Google Generative AI
+google-generativeai
+
+# Audio processing
+pydub
+
+# General utilities
+pathlib
